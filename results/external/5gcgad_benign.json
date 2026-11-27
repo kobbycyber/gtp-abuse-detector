@@ -1,0 +1,112 @@
+{
+  "sources": [
+    "/home/ubuntu/data/5g-cgad/benign_traffic.tar.xz"
+  ],
+  "label": "benign",
+  "config": {
+    "core_ips": "10.42.0.64,10.42.0.208",
+    "gnb_ips": "(none: strict R2)"
+  },
+  "frames": 11424512,
+  "gtpu_packets": 6218456,
+  "decode_errors": 0,
+  "prefilter_skipped_frames": 5075343,
+  "files": 29,
+  "members_read": 29,
+  "members": [
+    "pcaps/capture_20250513_102037.pcap",
+    "pcaps/capture_20250513_111832.pcap",
+    "pcaps/capture_20250513_105824.pcap",
+    "pcaps/capture_20250513_091958.pcap",
+    "pcaps/capture_20250513_122425.pcap",
+    "pcaps/capture_20250513_104337.pcap",
+    "pcaps/capture_20250513_121710.pcap",
+    "pcaps/capture_20250513_084426.pcap",
+    "pcaps/capture_20250513_113426.pcap",
+    "pcaps/capture_20250513_091259.pcap",
+    "pcaps/capture_20250513_121133.pcap",
+    "pcaps/capture_20250513_120411.pcap",
+    "pcaps/capture_20250513_090606.pcap",
+    "pcaps/capture_20250513_112630.pcap",
+    "pcaps/capture_20250513_110501.pcap",
+    "pcaps/capture_20250513_085215.pcap",
+    "pcaps/capture_20250513_103617.pcap",
+    "pcaps/capture_20250513_123544.pcap",
+    "pcaps/capture_20250513_083642.pcap",
+    "pcaps/capture_20250513_102821.pcap",
+    "pcaps/capture_20250513_105055.pcap",
+    "pcaps/capture_20250513_115634.pcap",
+    "pcaps/capture_20250513_085924.pcap",
+    "pcaps/capture_20250513_114904.pcap",
+    "pcaps/capture_20250513_122958.pcap",
+    "pcaps/capture_20250513_082837.pcap",
+    "pcaps/capture_20250513_114157.pcap",
+    "pcaps/capture_20250513_111159.pcap",
+    "pcaps/capture_20250513_082203.pcap"
+  ],
+  "flagged": {
+    "engine": 0,
+    "ablation": 0,
+    "naive": 0
+  },
+  "flagged_fraction": {
+    "engine": 0.0,
+    "ablation": 0.0,
+    "naive": 0.0
+  },
+  "flagged_wilson95": {
+    "engine": [
+      0.0,
+      6.177508545901898e-07
+    ],
+    "ablation": [
+      0.0,
+      6.177508545901898e-07
+    ],
+    "naive": [
+      0.0,
+      6.177508545901898e-07
+    ]
+  },
+  "rule_hits": {
+    "engine": {},
+    "ablation": {},
+    "naive": {}
+  },
+  "overlap_engine_ablation_naive": {
+    "000": 6218456
+  },
+  "census_tpdu_form": {
+    "ipv4": 6218456
+  },
+  "census_outer_extension_chains": {
+    "0x85": 6218456
+  },
+  "outer_ipv6_transport": 0,
+  "state": {
+    "engine": {
+      "teid_entries": 64,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "ablation": {
+      "teid_entries": 64,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "naive": {
+      "teid_entries": 64,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    }
+  },
+  "seconds": 18056.2,
+  "env": {
+    "python": "3.12.3",
+    "scapy": "2.7.0",
+    "host": "ip-10-216-0-61"
+  }
+}

@@ -223,6 +223,8 @@ all_scen = n_scen == len(SCEN)
 census_bare = sum(v.get("census_tpdu_form", {}).get("bare_gtp_gate", 0) for v in ext.values())
 census_wrapped = {s: v.get("census_tpdu_form", {}).get("ip_wrapped_gtpu", 0) for s, v in ext.items()}
 enc = ext.get("encapsulation")
+psc_all = [{"benign": "benign", "encapsulation": "encapsulation", "intraupf": "intra-UPF"}[s] for s in ("benign", "encapsulation", "intraupf")
+           if s in ext and ext[s].get("census_outer_extension_chains") == {"0x85": ext[s]["gtpu_packets"]}]
 decode_errors = sum(v.get("decode_errors", 0) for v in ext.values())
 rule_errs = sum(sum(st.get("rule_errors", {}).values()) for v in ext.values() for st in v["state"].values())
 
@@ -487,7 +489,7 @@ r.font.size = Pt(9.5)
 benign_clause = ""
 if "benign" in ext:
     b = ext["benign"]
-    benign_clause = f" and on {n(b['gtpu_packets'])} benign GTP-U packets of the external 5G-CGAD captures" if ext_flag("benign") == 0 else ""
+    benign_clause = f" or on {n(b['gtpu_packets'])} benign packets of an external dataset" if ext_flag("benign") == 0 else ""
 ABSTRACT = (
     "GTP-U carries 5G subscriber traffic between base stations and the User Plane Function (UPF) without "
     "authentication or integrity protection of its own. One abusive construction places a second GTP-U header "
@@ -1032,9 +1034,10 @@ if enc:
       f"{WORD[len(encdiag['files'])].lower()} capture files in which the nested GTP-U Length "
       f"({encdiag['example']['nested_gtpu_length_field']} octets in the first example) is shorter than the inner IPv4 "
       f"datagram it carries (total length {encdiag['example']['inner_ipv4_total_length']}); a conformant endpoint "
-      "would truncate that datagram, so the structural check rejects it. Every G-PDU in the encapsulation and "
-      "intra-UPF captures carries a PDU Session Container. The dataset contains no bare-nested packet, so it tests "
-      "false positives and real framing, not recovery.")
+      "would truncate that datagram, so the structural check rejects it. Every G-PDU in the "
+      f"{' and '.join([', '.join(psc_all[:-1]), psc_all[-1]] if len(psc_all) > 1 else psc_all)} captures carries a PDU "
+      "Session Container. The dataset contains no bare-nested packet, so it tests false positives and real framing, not "
+      "recovery.")
 msgs = [s for s in ("malformed", "bruteforce_gpdu") if s in ext]
 if msgs:
     mal, bf = ext.get("malformed"), ext.get("bruteforce_gpdu")
