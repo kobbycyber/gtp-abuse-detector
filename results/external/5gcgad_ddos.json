@@ -1,0 +1,146 @@
+{
+  "sources": [
+    "/home/ubuntu/data/5g-cgad/ddos_attack/**/*.pcap"
+  ],
+  "label": "attack",
+  "config": {
+    "core_ips": "10.42.0.64,10.42.0.208",
+    "gnb_ips": "(none: strict R2)"
+  },
+  "frames": 11606353,
+  "gtpu_packets": 11561011,
+  "decode_errors": 0,
+  "prefilter_skipped_frames": 43736,
+  "files": 53,
+  "members_read": 54,
+  "members": [
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_090029.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_090530.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_091030.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_091614.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_092223.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_092835.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_093437.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_094043.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_094651.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_095258.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_095908.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_100513.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_101119.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_101725.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_102331.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_102932.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_103539.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_104151.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_104806.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_105425.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_110036.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_110648.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_111302.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_111917.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_112526.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_113134.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_113748.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_114405.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_115019.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_115630.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_120241.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_120849.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_121506.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_122122.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_122733.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_123343.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_123955.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_124605.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_125220.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_125830.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_130437.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_131049.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_131700.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_132313.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_132924.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_133540.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_134151.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_134759.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_135409.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_140020.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_140634.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_141231.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_141743.pcap",
+    "/home/ubuntu/data/5g-cgad/ddos_attack/pcap_files/capture_20250824_142252.pcap"
+  ],
+  "flagged": {
+    "engine": 109,
+    "ablation": 109,
+    "naive": 109
+  },
+  "flagged_fraction": {
+    "engine": 9.42824118063723e-06,
+    "ablation": 9.42824118063723e-06,
+    "naive": 9.42824118063723e-06
+  },
+  "flagged_wilson95": {
+    "engine": [
+      7.816636742367702e-06,
+      1.137211631465215e-05
+    ],
+    "ablation": [
+      7.816636742367702e-06,
+      1.137211631465215e-05
+    ],
+    "naive": [
+      7.816636742367702e-06,
+      1.137211631465215e-05
+    ]
+  },
+  "rule_hits": {
+    "engine": {
+      "R3_CP_SMUGGLING": 109
+    },
+    "ablation": {
+      "R3_CP_SMUGGLING": 109
+    },
+    "naive": {
+      "R3_CP_SMUGGLING": 109
+    }
+  },
+  "overlap_engine_ablation_naive": {
+    "000": 11560902,
+    "111": 109
+  },
+  "census_tpdu_form": {
+    "ipv4": 11561009,
+    "msg_26": 2
+  },
+  "census_outer_extension_chains": {
+    "0x85": 11561009,
+    "0x85,0x40": 2
+  },
+  "outer_ipv6_transport": 0,
+  "state": {
+    "engine": {
+      "teid_entries": 26,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "ablation": {
+      "teid_entries": 26,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "naive": {
+      "teid_entries": 26,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    }
+  },
+  "seconds": 25193.8,
+  "env": {
+    "python": "3.12.3",
+    "scapy": "2.7.0",
+    "host": "ip-10-216-0-61"
+  }
+}

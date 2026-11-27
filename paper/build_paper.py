@@ -1027,7 +1027,7 @@ if "benign" in ext:
       "and its G-PDUs carry the extension headers of N3 framing.")
 if enc:
     P(f"In the encapsulation scenario all {n(enc['gtpu_packets'])} GTP-U packets are nested, and the census found "
-      f"every one to be IP-wrapped; no scenario scored contained a T-PDU that passes the bare-nesting gate "
+      f"every one to be IP-wrapped; no scenario contained a T-PDU that passes the bare-nesting gate "
       f"({census_bare} packets). All three arms flagged all {n(enc['gtpu_packets'])} packets through R3, the inner UDP "
       f"datagram to port 2152. R1 fired on {n(enc['rule_hits']['engine'].get('R1_GTP_IN_GTP', 0))} of them for the "
       f"detector and on all {n(enc['rule_hits']['naive'].get('R1_GTP_IN_GTP', 0))} for the baseline. The "
@@ -1066,8 +1066,14 @@ if "intraupf" in ext:
       "rules' scope; any finding in them reflects a rule condition met by individual packets.")
 if "ddos" in ext:
     dd = ext["ddos"]
-    P(f"In the DDoS captures the detector flagged {n(ext_flag('ddos'))} of {n(dd['gtpu_packets'])} GTP-U packets "
-      f"({', '.join(sorted(k.split('_')[0] for k in dd['rule_hits']['engine'])) or 'no rule'}).")
+    ddi = J("external/5gcgad_ddos_flagged_inner.json")
+    inner_txt = ""
+    if ddi and len(ddi["inner"]) == 1 and ddi["inner"][0]["udp_dport"] == 2123:
+        inner_txt = (f", all in {WORD[len(ddi['files'])].lower()} capture file and all through R3: inner UDP datagrams to "
+                     "the GTP-C port 2123")
+    same = len(set(dd["flagged"].values())) == 1 and set(dd["overlap_engine_ablation_naive"]) <= {"000", "111"}
+    P(f"In the DDoS captures the detector flagged {n(ext_flag('ddos'))} of {n(dd['gtpu_packets'])} GTP-U packets"
+      f"{inner_txt}." + (" The three arms flagged the same packets." if same else ""))
 P(f"No frame failed to decode and no rule raised an exception in any scenario ({decode_errors} decode errors, "
   f"{rule_errs} rule errors).")
 missing_scen = [scen_names[s] for s in SCEN if s not in ext]

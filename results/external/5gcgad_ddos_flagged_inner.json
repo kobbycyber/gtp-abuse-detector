@@ -1,0 +1,16 @@
+{
+ "flagged_frames": 109,
+ "files": {
+  "capture_20250824_140634.pcap": 109
+ },
+ "inner": [
+  {
+   "dst": "10.45.0.1",
+   "proto": 17,
+   "rules": "R3_CP_SMUGGLING",
+   "src": "10.81.147.254",
+   "udp_dport": 2123,
+   "packets": 109
+  }
+ ]
+}
