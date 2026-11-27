@@ -1017,7 +1017,8 @@ for s in SCEN:
     rules = ", ".join(sorted(k.split("_")[0] for k in v["rule_hits"]["engine"])) or "–"
     form = v.get("census_tpdu_form", {})
     top = "; ".join(f"{FORM.get(k, k)} {n(c)}" for k, c in sorted(form.items(), key=lambda kv: -kv[1])[:2])
-    ext_rows.append([scen_names[s], n(v["gtpu_packets"]), f"{n(ext_flag(s))} ({rules})", n(ext_flag(s, "ablation")), n(ext_flag(s, "naive")), top])
+    ext_rows.append([scen_names[s], n(v["gtpu_packets"]), n(ext_flag(s)) if rules == "–" else f"{n(ext_flag(s))} ({rules})",
+                     n(ext_flag(s, "ablation")), n(ext_flag(s, "naive")), top])
 if "benign" in ext:
     bb = ext["benign"]
     blo, bhi = wilson(ext_flag("benign"), bb["gtpu_packets"])
@@ -1049,9 +1050,12 @@ if msgs:
       "is not detected; this is the unseen-TEID blind spot of Table 7.")
 if "bruteforce_multi" in ext:
     bm = ext["bruteforce_multi"]
-    P(f"In the multi-message brute-force captures R2 flagged {n(ext_flag('bruteforce_multi'))} of "
-      f"{n(bm['gtpu_packets'])} GTP-U packets ({pct(ext_flag('bruteforce_multi') / bm['gtpu_packets'])}), again on "
-      "repeated (receiver, TEID) pairs rather than on the enumeration.")
+    bmf = bm["census_tpdu_form"]
+    P(f"The multi-message brute-force captures hold {n(bm['gtpu_packets'])} GTP-U messages: "
+      f"{n(bmf.get('msg_26', 0))} Error Indications, {n(bmf.get('ipv4', 0))} G-PDUs carrying IPv4 and "
+      f"{n(bmf.get('msg_1', 0) + bmf.get('msg_2', 0))} Echo messages. R2 flagged {n(ext_flag('bruteforce_multi'))} of them "
+      f"({pct(ext_flag('bruteforce_multi') / bm['gtpu_packets'])}), again on repeated (receiver, TEID) pairs rather "
+      "than on the enumeration.")
 if "intraupf" in ext:
     iu = ext["intraupf"]
     ov = iu["overlap_engine_ablation_naive"]
