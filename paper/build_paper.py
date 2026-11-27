@@ -205,6 +205,7 @@ nonip_negs = ["fixtures/neg_ethernet_pdu", "fixtures/neg_unstructured_random", "
 assert all(runs[k]["zeek_analyzer_failures"] == {"non-IP packet in GTPv1": 1} for k in nonip_negs)
 assert "GTP-in-GTP" in runs["classes/ip_wrapped_nested"]["zeek_analyzer_failures"] and "GTP-in-GTP" in runs["fixtures/wrapped_2152"]["zeek_analyzer_failures"]
 assert runs["fixtures/wrapped_2152"]["tshark_4_2"].get("gtp_x2") == runs["fixtures/wrapped_2152"]["tshark_4_2"]["frames"]
+rand_ip = sum(v for k, v in runs["fixtures/neg_unstructured_random"]["tshark_4_2"].items() if k.startswith("after_gtp=ip"))
 sigs = re.search(r"(\d+) signatures processed", runs["classes/bare_nested"]["suricata_rules_line"]).group(1)
 zeek_img = [l for l in comp["images"] if l.startswith("zeek/")][0].split("@sha256:")[1][:12]
 suri_img = [l for l in comp["images"] if l.startswith("jasonish/")][0].split("@sha256:")[1][:12]
@@ -861,7 +862,8 @@ P(f"No tool reported bare nesting as a nested tunnel (Table 5). For each of the 
   "and the generator's bare-nested capture, Zeek raised one analyzer violation, 'non-IP packet in GTPv1', and logged "
   "no inner connection or tunnel. It raised the same violation for the Ethernet-session negative and the three "
   "Unstructured negatives. tshark, in both releases, showed GTP once and left the T-PDU undissected, as it did for "
-  "the Unstructured negatives. Suricata raised no alert on any of the 36 captures. The default outputs therefore do "
+  f"the Unstructured negatives, except that tshark 4.2.2's IP heuristics decoded {rand_ip} of the "
+  f"{runs['fixtures/neg_unstructured_random']['tshark_4_2']['frames']} random payloads as IPv4 or IPv6. Suricata raised no alert on any of the 36 captures. The default outputs therefore do "
   "not separate bare nesting from benign non-IP payloads: a policy that alerted on Zeek's violation would alert on "
   "every Unstructured session as well. Both Zeek and tshark did report IP-wrapped nesting to port 2152, as a "
   "'GTP-in-GTP' violation and as a second GTP layer respectively. Zeek parsed the wrapper to port 4789 as VXLAN, and "
@@ -872,7 +874,7 @@ table("Default output of the pinned analysers.",
       [[f"Bare nesting ({len(in_scope)} families and the generator capture)", "'non-IP packet in GTPv1'; no inner connection", "No alert", "GTP once; T-PDU undissected"],
        ["Nested header without an IP packet (3 families)", "'Truncated GTPv1' (2) or 'non-IP packet in GTPv1' (1)", "No alert", "GTP once"],
        ["IP-wrapped to UDP 2152 (family and generator capture)", "'GTP-in-GTP' violation", "No alert", "GTP twice"],
-       ["IP-wrapped to UDP 4789", "Parsed as VXLAN", "No alert", "GTP once; inner payload undissected"],
+       ["IP-wrapped to UDP 4789", "Parsed as VXLAN", "No alert", "GTP once; inner IP decoded, nested GTP-U undissected"],
        ["Ethernet-session and Unstructured negatives (4 families)", "'non-IP packet in GTPv1'", "No alert", "GTP once (Ethernet decoded for the Ethernet frame)"],
        ["IP payloads and plane crossing (benign, PFCP, SCTP, inner-to-core)", "GTPv1 tunnel and inner connections logged; no notice", "No alert", "GTP once; inner IP decoded"]],
       [Cm(4.6), Cm(4.6), Cm(2.8), Cm(4.0)])
