@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	quic
+#open	2026-11-26-21-23-52
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	client_initial_dcid	client_scid	server_scid	server_name	client_protocol	history
+#types	time	string	addr	port	addr	port	string	string	string	string	string	string	string
+1800000853.000000	CE2M6D7qa5sBz1A4f	2001:db8:45::d	16039	2001:db8:99::7	443	unknown-41e5af1a	de58d5ff4c84f4f5190546e3b897e3f0633f832b90caf5b8a53eb9b7ee34d5d4fe5c1483e42aefc73a91c40fead843c1	a625879c6ff311a56d399e610214a8f0a9b2a2763a3abb482c2db3061a71c77dda8f76cd463b7730779cc57e1c23866b430ee08249ebc9b772f1103cd3fdd334abb13a125a6929be4859e863fcb252981d94ff20de37ea3195d776c20a83e943913f3c09e5647e937ce30b3e815f18bf1bbecbe9bd153f3deb769e7b473fa42119d6cf7c3f41aadbc4298179e67b9f4a	-	-	-	U
+#close	2026-11-26-21-23-52

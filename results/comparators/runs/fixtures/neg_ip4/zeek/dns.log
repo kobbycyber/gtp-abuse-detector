@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2026-11-26-21-23-27
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	rtt	query	qclass	qclass_name	qtype	qtype_name	rcode	rcode_name	AA	TC	RD	RA	Z	answers	TTLs	rejected	opcode	opcode_name
+#types	time	string	addr	port	addr	port	enum	count	interval	string	count	string	count	string	count	string	bool	bool	bool	bool	count	vector[string]	vector[interval]	bool	count	string
+1800000837.000000	C1iZdL3BDIL9z0v9nd	198.51.100.7	53	10.45.0.2	36097	udp	9883	-	-	-	-	-	-	2	SERVFAIL	F	F	F	F	0	-	-	F	5	dynamic-update
+#close	2026-11-26-21-23-27

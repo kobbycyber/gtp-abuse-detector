@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	analyzer
+#open	2026-11-26-21-25-39
+#fields	ts	analyzer_kind	analyzer_name	uid	fuid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	failure_reason	failure_data
+#types	time	string	string	string	string	addr	port	addr	port	enum	string	string
+1800000880.000000	packet	GTPV1	Catu5A21lpYOObFfJd	-	10.10.10.20	2152	10.10.10.10	2152	udp	non-IP packet in GTPv1	-
+#close	2026-11-26-21-25-39

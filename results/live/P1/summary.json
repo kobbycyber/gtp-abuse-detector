@@ -1,0 +1,321 @@
+{
+ "run": "P1",
+ "mode": "n3",
+ "teid": "0x72e6",
+ "corpus": {
+  "packets": 500,
+  "malicious": 400,
+  "benign": 100,
+  "by_class": {
+   "benign": 100,
+   "ngap_smuggle": 78,
+   "pfcp_smuggle": 87,
+   "teid_spoof": 93,
+   "inner_to_core": 63,
+   "gtp_in_gtp": 79
+  },
+  "distinct_datagrams": 6,
+  "distinct_by_class": {
+   "inner_to_core": 1,
+   "teid_spoof": 1,
+   "ngap_smuggle": 1,
+   "gtp_in_gtp": 1,
+   "benign": 1,
+   "pfcp_smuggle": 1
+  }
+ },
+ "sent": {
+  "packets": 500,
+  "sequence_equals_corpus": true
+ },
+ "n3_capture": {
+  "frames": 2397,
+  "tcpdump": {
+   "captured": 2397,
+   "received_by_filter": 2397,
+   "dropped_by_kernel": 0
+  },
+  "corpus_packets_captured": 500,
+  "corpus_sequence_equals_generated": true,
+  "background_gtpu": 1897,
+  "background_uplink_to_upf": 700,
+  "background_downlink": 1197,
+  "missing_by_hash": {}
+ },
+ "live_detector": {
+  "packets_logged": 2397,
+  "corpus_packets": 500,
+  "corpus_sequence_equals_generated": true,
+  "background_packets": 1897,
+  "background_flagged": 0,
+  "background_rules": {},
+  "confusion_vs_labels": {
+   "tp": 400,
+   "fp": 0,
+   "fn": 0,
+   "tn": 100
+  },
+  "by_class": {
+   "benign": {
+    "flagged": 0,
+    "total": 100
+   },
+   "ngap_smuggle": {
+    "flagged": 78,
+    "total": 78
+   },
+   "pfcp_smuggle": {
+    "flagged": 87,
+    "total": 87
+   },
+   "teid_spoof": {
+    "flagged": 93,
+    "total": 93
+   },
+   "inner_to_core": {
+    "flagged": 63,
+    "total": 63
+   },
+   "gtp_in_gtp": {
+    "flagged": 79,
+    "total": 79
+   }
+  },
+  "per_packet_agreement_with_offline": {
+   "agree": 500,
+   "of": 500
+  }
+ },
+ "offline_corpus": {
+  "confusion": {
+   "tp": 400,
+   "fp": 0,
+   "fn": 0,
+   "tn": 100
+  },
+  "by_class": {
+   "benign": {
+    "flagged": 0,
+    "total": 100
+   },
+   "ngap_smuggle": {
+    "flagged": 78,
+    "total": 78
+   },
+   "pfcp_smuggle": {
+    "flagged": 87,
+    "total": 87
+   },
+   "teid_spoof": {
+    "flagged": 93,
+    "total": 93
+   },
+   "inner_to_core": {
+    "flagged": 63,
+    "total": 63
+   },
+   "gtp_in_gtp": {
+    "flagged": 79,
+    "total": 79
+   }
+  }
+ },
+ "reports": {
+  "live_metrics.json": {
+   "packets_seen": 2397,
+   "gtpu_packets": 2397,
+   "rule_hits": {
+    "R3_CP_SMUGGLING": 165,
+    "R4_INNER_TO_CORE": 228,
+    "R2_TEID_SPOOF": 93,
+    "R1_GTP_IN_GTP": 79
+   },
+   "latency": {
+    "count": 2397,
+    "mean_us": 740.3,
+    "p50_us": 691.93,
+    "p95_us": 1629.16,
+    "p99_us": 3038.16,
+    "max_us": 43924.61
+   },
+   "detector_state": {
+    "teid_entries": 8,
+    "teid_evictions": 0,
+    "teid_expired": 0,
+    "rule_errors": {}
+   }
+  },
+  "offline_metrics.json": {
+   "packets_seen": 500,
+   "gtpu_packets": 500,
+   "rule_hits": {
+    "R3_CP_SMUGGLING": 165,
+    "R4_INNER_TO_CORE": 228,
+    "R2_TEID_SPOOF": 93,
+    "R1_GTP_IN_GTP": 79
+   },
+   "latency": {
+    "count": 500,
+    "mean_us": 163.36,
+    "p50_us": 87.8,
+    "p95_us": 570.52,
+    "p99_us": 717.8,
+    "max_us": 1273.58
+   },
+   "classification": {
+    "tp": 400,
+    "fp": 0,
+    "fn": 0,
+    "tn": 100,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "detector_state": {
+    "teid_entries": 1,
+    "teid_evictions": 0,
+    "teid_expired": 0,
+    "rule_errors": {}
+   }
+  },
+  "n3_offline_metrics.json": {
+   "packets_seen": 2397,
+   "gtpu_packets": 2397,
+   "rule_hits": {
+    "R3_CP_SMUGGLING": 165,
+    "R4_INNER_TO_CORE": 228,
+    "R2_TEID_SPOOF": 93,
+    "R1_GTP_IN_GTP": 79
+   },
+   "latency": {
+    "count": 2397,
+    "mean_us": 405.1,
+    "p50_us": 523.85,
+    "p95_us": 755.95,
+    "p99_us": 886.57,
+    "max_us": 1361.57
+   },
+   "detector_state": {
+    "teid_entries": 8,
+    "teid_evictions": 0,
+    "teid_expired": 0,
+    "rule_errors": {}
+   }
+  }
+ },
+ "finding_streams": {
+  "live": 565,
+  "offline": 565,
+  "live_equals_offline": true
+ },
+ "upf_observation": {
+  "by_tpdu": {
+   "b64d2f56c38aaafb": {
+    "classes": "ngap_smuggle",
+    "generated": 78,
+    "seen_on_ogstun": 0
+   },
+   "99895a3909e76323": {
+    "classes": "pfcp_smuggle",
+    "generated": 87,
+    "seen_on_ogstun": 0
+   },
+   "4730e27e7488e405": {
+    "classes": "gtp_in_gtp",
+    "generated": 79,
+    "seen_on_ogstun": 0
+   },
+   "38a3dfa3c1640235": {
+    "classes": "benign+teid_spoof",
+    "generated": 193,
+    "seen_on_ogstun": 0
+   },
+   "13c4bccf0a835517": {
+    "classes": "inner_to_core",
+    "generated": 63,
+    "seen_on_ogstun": 0
+   }
+  },
+  "ogstun_counter_delta": {
+   "rx": {
+    "bytes": 43938,
+    "packets": 700,
+    "errors": 0,
+    "dropped": 0,
+    "over_errors": 0,
+    "multicast": 0
+   },
+   "tx": {
+    "bytes": 576134,
+    "packets": 697,
+    "errors": 0,
+    "dropped": 0,
+    "carrier_errors": 0,
+    "collisions": 0
+   }
+  },
+  "ogstun_frames": 1397,
+  "ogstun_tcpdump": {
+   "captured": 1397,
+   "received_by_filter": 1397,
+   "dropped_by_kernel": 0
+  },
+  "ogstun_icmp": {
+   "10.45.0.2>10.10.20.100 type=8 code=0": 35,
+   "10.10.20.100>10.45.0.2 type=0 code=0": 35,
+   "10.45.0.3>10.10.20.100 type=8 code=0": 34,
+   "10.10.20.100>10.45.0.3 type=0 code=0": 34,
+   "10.45.0.4>10.10.20.100 type=8 code=0": 33,
+   "10.10.20.100>10.45.0.4 type=0 code=0": 33
+  },
+  "lab_segment_arp_requests": {
+   "10.10.10.5": 1,
+   "10.10.10.10": 3,
+   "10.10.10.66": 6
+  },
+  "lab_segment_ip_from_ue_pool_or_nat": 0,
+  "n6_frames": 1098,
+  "n6_dst": {
+   "10.10.20.100": 700,
+   "10.10.20.10": 396
+  },
+  "upf_log_lines": 1000,
+  "upf_log_error_lines": [
+   "\u001b[32m11/26 21:58:37.223\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.225\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.227\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.231\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.236\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.241\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.66] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.246\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.251\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.256\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.66] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.261\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.66] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.266\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.272\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.276\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.281\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.286\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.291\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.297\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.301\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.306\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.311\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.316\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.321\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.326\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.331\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.336\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.66] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.341\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.346\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.351\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.356\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)",
+   "\u001b[32m11/26 21:58:37.361\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: [10.10.10.10] Send Error Indication [TEID:0x72e6] to [10.10.10.20] (../src/upf/gtp-path.c:491)"
+  ]
+ },
+ "isolation": {
+  "host_uplink_frames_with_lab_addresses": 0,
+  "egress_guard_after": "Chain GTP_LAB_EGRESS (1 references)\n    pkts      bytes target     prot opt in     out     source               destination         \n       0        0 DROP       0    --  *      enp39s0  10.10.10.0/24        0.0.0.0/0           \n       0        0 DROP       0    --  *      enp39s0  10.10.20.0/24        0.0.0.0/0           \n       0        0 DROP       0    --  *      enp39s0  10.45.0.0/16         0.0.0.0/0           \n"
+ }
+}

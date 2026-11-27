@@ -1,0 +1,42 @@
+{
+ "seed": 4049,
+ "strict_inner_ip": true,
+ "analytic_first_order": {
+  "uniform_R3_ipv4_sctp": 0.000244140625,
+  "uniform_R3_ipv6_nh132_if_supported": 0.000244140625,
+  "uniform_R1_gate": 1.6298145055770874e-08,
+  "gtp_prefix_R1_gate_given_valid_prefix": 9.5367431640625e-06,
+  "note": "Order-of-magnitude estimates: they ignore option/extension flags, the G-PDU 20-octet minimum and Scapy-specific decode paths."
+ },
+ "uniform": {
+  "n": 500000,
+  "any": 0,
+  "any_wilson95": [
+   0.0,
+   7.68285873582015e-06
+  ],
+  "any_cp95": [
+   0.0,
+   7.377731692631547e-06
+  ],
+  "by_rule": {},
+  "rule_errors": {},
+  "examples": []
+ },
+ "gtp_prefix": {
+  "n": 500000,
+  "any": 0,
+  "any_wilson95": [
+   0.0,
+   7.68285873582015e-06
+  ],
+  "any_cp95": [
+   0.0,
+   7.377731692631547e-06
+  ],
+  "by_rule": {},
+  "rule_errors": {},
+  "examples": []
+ },
+ "seconds": 406.3
+}

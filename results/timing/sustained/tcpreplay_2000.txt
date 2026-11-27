@@ -1,0 +1,9 @@
+Actual: 60000 packets (8362033 bytes) sent in 29.99 seconds
+Rated: 278739.0 Bps, 2.22 Mbps, 2000.03 pps
+Flows: 3 flows, 0.10 fps, 60000 unique flow packets, 0 unique non-flow packets
+Statistics for network device: veth-host
+	Successful packets:        60000
+	Failed packets:            0
+	Truncated packets:         0
+	Retried packets (ENOBUFS): 0
+	Retried packets (EAGAIN):  0

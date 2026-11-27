@@ -1,0 +1,16 @@
+tests_s270	0	2026-11-27T09:00:45Z	3.6	bash -c cd './detector' && PYTHONDONTWRITEBYTECODE=1 'python3' -m pytest tests/ -q -p no:cacheprovider -rA
+tests_s244	0	2026-11-27T09:00:48Z	2.3	D244 ./detector sh -c PYTHONDONTWRITEBYTECODE=1 python3 -m pytest tests/ -q -p no:cacheprovider
+benchmark	0	2026-11-27T09:00:51Z	6.0	bash -c cd '.' && 'python3' eval/benchmark.py --seeds 1337,1,2,3,4 --benign 600 --per-class 120 --metrics-out './work/offline/benchmark.json'
+heldout_plain	0	2026-11-27T09:00:57Z	12.7	bash -c cd '.' && 'python3' eval/heldout.py --out './work/offline/heldout_plain.json'
+heldout_ext	0	2026-11-27T09:01:09Z	23.3	bash -c cd '.' && 'python3' eval/heldout.py --realistic-outer --out './work/offline/heldout_ext.json'
+arms_plain	0	2026-11-27T09:01:33Z	11.8	bash -c cd '.' && 'python3' eval/experiments/heldout_arms.py --out './work/offline/heldout_plain_arms.json'
+arms_ext	0	2026-11-27T09:01:44Z	26.1	bash -c cd '.' && 'python3' eval/experiments/heldout_arms.py --realistic-outer --out './work/offline/heldout_ext_arms.json'
+xversion_dev1337_s270	0	2026-11-27T09:02:11Z	1.0	bash -c 'python3' './eval/experiments/xversion_dump.py' --tree '.' --corpus dev1337 > './work/offline/xversion/dev1337.scapy270.jsonl'
+xversion_dev1337_s244	0	2026-11-27T09:02:12Z	0.9	D244 . sh -c python3 './eval/experiments/xversion_dump.py' --tree '.' --corpus dev1337 > './work/offline/xversion/dev1337.scapy244.jsonl'
+xversion_held101_ext_s270	0	2026-11-27T09:02:13Z	2.1	bash -c 'python3' './eval/experiments/xversion_dump.py' --tree '.' --corpus held101_ext > './work/offline/xversion/held101_ext.scapy270.jsonl'
+xversion_held101_ext_s244	0	2026-11-27T09:02:15Z	1.7	D244 . sh -c python3 './eval/experiments/xversion_dump.py' --tree '.' --corpus held101_ext > './work/offline/xversion/held101_ext.scapy244.jsonl'
+fixtures_build	0	2026-11-27T09:02:16Z	0.1	python3 ./eval/experiments/spec_fixtures.py --out ./work/offline/fixtures --per-family 40 --seed 2911
+fixtures_s270	0	2026-11-27T09:02:16Z	0.8	python3 ./eval/experiments/score_fixtures.py --tree . --name engine --fixtures ./work/offline/fixtures --out ./work/offline/fixtures/score_s270.json
+fixtures_s244	0	2026-11-27T09:02:17Z	0.6	D244 . python3 ./eval/experiments/score_fixtures.py --tree . --name engine_s244 --fixtures ./work/offline/fixtures --out ./work/offline/fixtures/score_s244.json
+collisions_lenient	0	2026-11-27T09:02:18Z	395.1	nice -n 5 python3 ./eval/experiments/gate_collision.py --tree . --n 500000 --lenient-inner-ip --out ./work/offline/gate_collision_lenient.json
+collisions	0	2026-11-27T09:02:18Z	407.0	nice -n 5 python3 ./eval/experiments/gate_collision.py --tree . --n 500000 --out ./work/offline/gate_collision.json

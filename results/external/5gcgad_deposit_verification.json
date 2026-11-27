@@ -1,0 +1,78 @@
+{
+ "all_ok": true,
+ "matches_recorded_manifest": true,
+ "files": [
+  {
+   "pathname": "/csv files/brute_force_attack_labeled.csv",
+   "size": 978371,
+   "sha256": "2470db86e7b111c38b854557048c16cce6611a35e77cbb48882dbb1dbddce950",
+   "ok": true
+  },
+  {
+   "pathname": "/csv files/gtp_encapsulation_labeled.csv",
+   "size": 1743313,
+   "sha256": "687076bb988bd7bfb074112f0a292d3e129d26b3ea09bc888ceba269eb238447",
+   "ok": true
+  },
+  {
+   "pathname": "/pcap_files/gtp_malformed.tar.xz",
+   "size": 1779232,
+   "sha256": "983b1101b25e88f2d565bc6e020d722fec7545b1f8e3b795e699b31d5de56330",
+   "ok": true
+  },
+  {
+   "pathname": "/pcap_files/gtp_encapsulation.tar.xz",
+   "size": 2597604,
+   "sha256": "122329d703364e612761738c3e144d73c21cc6c62604aa91c88409af61375048",
+   "ok": true
+  },
+  {
+   "pathname": "/csv files/ddos_attack_labeled.csv",
+   "size": 3034809,
+   "sha256": "c1bb6403e8684d27398d7ddb3efe4faef897d8b405d21784811f30d38690b92a",
+   "ok": true
+  },
+  {
+   "pathname": "/csv files/benign_labeled.csv",
+   "size": 4986610,
+   "sha256": "aae5431e746bbc9d60a24531098ba2b32c72fdab02bb29a2cd91be5bdb3d77c1",
+   "ok": true
+  },
+  {
+   "pathname": "/csv files/intra_upf_ddos_attack_labeled.csv",
+   "size": 6724206,
+   "sha256": "4b85464e136b0bb31bbe2a61905c4057a81f388ac5bedeac5d75dcd77337848d",
+   "ok": true
+  },
+  {
+   "pathname": "/pcap_files/intra_upf_dos_attack.tar.xz",
+   "size": 6795812,
+   "sha256": "04948277511eb1f9ff3f694f6a01a1b178e14ac1863070b3df4c9f998245c7e2",
+   "ok": true
+  },
+  {
+   "pathname": "/csv files/gtp_malformed_labeled.csv",
+   "size": 15191228,
+   "sha256": "1a5b132b3140828acccb4165030733feee42f01e38e6f0faf02ac0ad2a9446c9",
+   "ok": true
+  },
+  {
+   "pathname": "/pcap_files/brute_force_attack.tar.xz",
+   "size": 44841332,
+   "sha256": "91e621014cceb0e4d41c998eb05a97f9984fcc2f2715438aa7d6c4bd11d97b1f",
+   "ok": true
+  },
+  {
+   "pathname": "/pcap_files/ddos_attack.tar.xz",
+   "size": 237521052,
+   "sha256": "f2da6bbdf4c6ac9ff1b998e5327ac307afabdaf747a60762f4dc2a7b023be75a",
+   "ok": true
+  },
+  {
+   "pathname": "/pcap_files/benign_traffic.tar.xz",
+   "size": 6571679688,
+   "sha256": "1a7e0bf3dfa3a21c4efd2b8bca0031bf60b99e38eb42093677e06a52db9715bb",
+   "ok": true
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+Zeek, Suricata and tshark report bare-nested GTP-U like benign non-IP payloads
+Recovering the T-PDU from the GTP-U Length field restores bare-nested detection
+520 of 600 specification-derived bare-nested packets flagged; 0 of 360 negatives
+No finding on 1,000,000 random payloads once the inner IP packet must be valid
+Open5GS 2.8.0 dropped bare-nested packets but forwarded the other attack classes

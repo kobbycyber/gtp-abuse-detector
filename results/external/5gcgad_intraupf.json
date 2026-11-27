@@ -1,0 +1,144 @@
+{
+  "sources": [
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/**/*.pcap"
+  ],
+  "label": "attack",
+  "config": {
+    "core_ips": "10.42.0.64,10.42.0.208",
+    "gnb_ips": "(none: strict R2)"
+  },
+  "frames": 435028,
+  "gtpu_packets": 426949,
+  "decode_errors": 0,
+  "prefilter_skipped_frames": 8079,
+  "files": 30,
+  "members_read": 51,
+  "members": [
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_143843.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_144358.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_144903.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_145411.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_145917.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_150424.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_150930.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_151436.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_151942.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_152448.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_152954.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_153500.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_154005.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_154510.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_155012.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_155514.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_160016.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_160518.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_161021.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_161523.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_162028.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_162530.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_163033.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_163536.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_164038.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_164541.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_165044.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_165547.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_170049.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_170552.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_171052.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_171552.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_172053.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_172553.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_173053.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_173553.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_174053.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_174553.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_175053.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_175553.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_180053.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_180553.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_181053.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_181553.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_182053.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_182554.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_183054.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_183554.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_184054.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_184554.pcap",
+    "/home/ubuntu/data/5g-cgad/intra_upf_dos_attack/pcap_files/capture_20250824_185054.pcap"
+  ],
+  "flagged": {
+    "engine": 1,
+    "ablation": 1,
+    "naive": 3
+  },
+  "flagged_fraction": {
+    "engine": 2.342200122262846e-06,
+    "ablation": 2.342200122262846e-06,
+    "naive": 7.026600366788539e-06
+  },
+  "flagged_wilson95": {
+    "engine": [
+      4.134559492349641e-07,
+      1.3268286655723378e-05
+    ],
+    "ablation": [
+      4.134559492349641e-07,
+      1.3268286655723378e-05
+    ],
+    "naive": [
+      2.3896810182496974e-06,
+      2.0660777781059653e-05
+    ]
+  },
+  "rule_hits": {
+    "engine": {
+      "R3_CP_SMUGGLING": 1
+    },
+    "ablation": {
+      "R3_CP_SMUGGLING": 1
+    },
+    "naive": {
+      "R1_GTP_IN_GTP": 3,
+      "R3_CP_SMUGGLING": 1
+    }
+  },
+  "overlap_engine_ablation_naive": {
+    "000": 426946,
+    "001": 2,
+    "111": 1
+  },
+  "census_tpdu_form": {
+    "ipv4": 426946,
+    "ipv4_udp2152_nongtp": 3
+  },
+  "census_outer_extension_chains": {
+    "0x85": 426949
+  },
+  "outer_ipv6_transport": 0,
+  "state": {
+    "engine": {
+      "teid_entries": 2,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "ablation": {
+      "teid_entries": 2,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "naive": {
+      "teid_entries": 2,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    }
+  },
+  "seconds": 6547.3,
+  "env": {
+    "python": "3.12.3",
+    "scapy": "2.7.0",
+    "host": "ip-10-216-0-61"
+  }
+}

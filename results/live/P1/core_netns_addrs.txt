@@ -1,0 +1,4 @@
+1: lo    inet 127.0.0.1/8 scope host lo\       valid_lft forever preferred_lft forever
+2: n6    inet 10.10.20.10/24 brd 10.10.20.255 scope global n6\       valid_lft forever preferred_lft forever
+3: n3    inet 10.10.10.10/24 brd 10.10.10.255 scope global n3\       valid_lft forever preferred_lft forever
+4: ogstun    inet 10.45.0.1/16 scope global ogstun\       valid_lft forever preferred_lft forever

@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	quic
+#open	2026-11-26-21-23-27
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	client_initial_dcid	client_scid	server_scid	server_name	client_protocol	history
+#types	time	string	addr	port	addr	port	string	string	string	string	string	string	string
+1800000804.000000	C1IGDV3cnhVKvv9XXg	10.45.0.22	45458	192.0.2.33	443	unknown-42193ac6	f1d1f040f1125dabd4929e33b5deaf3e9dd45641f57026b796d189856f1ea2407f	1007283e6e48896bee31f996386f8414513119bb331d277f1dd5ee37b3c84ecd0e38853a438ee913f26d107e32dcbf571f978f67171bd488e63fb8d136463554941a8e3d5d1953c01e075906a543908ce9b3733dd97791bc7382	-	-	-	U
+1800000829.000000	CBkdPx2XQEb4MysQe5	10.45.0.11	11978	192.0.2.33	443	unknown-b528b94a	0c59db3d150fab6b46a035de18c89d14ad58c84ef4f17710b8f7b949db9105f0d88e628a7ac41df1756e3d004af34a67a7ed3035242ead74dfd584b34fba8b19b895bf8ca928f83996bdf62addfe87807106f8916309de559c12d8773eb2f45c32b42fb5105ec1	f90fc133d67ca226d6a94a8359	-	-	-	U
+#close	2026-11-26-21-23-27

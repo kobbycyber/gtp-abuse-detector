@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.log
+!results/**/*.log
+.~lock.*#
+.DS_Store
+captures/*
+!captures/.gitkeep
+!captures/dissector_probe.pcap
+work/

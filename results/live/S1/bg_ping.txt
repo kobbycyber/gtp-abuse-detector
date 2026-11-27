@@ -1,0 +1,3 @@
+/tmp/bg_ping0.log: 36 packets transmitted, 36 received, 0% packet loss, time 17570ms
+/tmp/bg_ping1.log: 35 packets transmitted, 35 received, 0% packet loss, time 17063ms
+/tmp/bg_ping2.log: 35 packets transmitted, 35 received, 0% packet loss, time 17059ms

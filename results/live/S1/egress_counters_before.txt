@@ -1,0 +1,5 @@
+Chain GTP_LAB_EGRESS (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 DROP       0    --  *      enp39s0  10.10.10.0/24        0.0.0.0/0           
+       0        0 DROP       0    --  *      enp39s0  10.10.20.0/24        0.0.0.0/0           
+       0        0 DROP       0    --  *      enp39s0  10.45.0.0/16         0.0.0.0/0           

@@ -1,0 +1,10 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	analyzer
+#open	2026-11-26-21-13-58
+#fields	ts	analyzer_kind	analyzer_name	uid	fuid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	failure_reason	failure_data
+#types	time	string	string	string	string	addr	port	addr	port	enum	string	string
+1795727423.364518	packet	GTPV1	CsNK102R5DfkQpL5wa	-	10.45.0.2	2152	10.45.0.1	2152	udp	GTP-in-GTP	-
+#close	2026-11-26-21-13-58

@@ -1,0 +1,325 @@
+{
+ "run": "S3",
+ "mode": "n3",
+ "teid": "0x72e6",
+ "corpus": {
+  "packets": 500,
+  "malicious": 400,
+  "benign": 100,
+  "by_class": {
+   "pfcp_smuggle": 75,
+   "gtp_in_gtp": 84,
+   "ngap_smuggle": 87,
+   "benign": 100,
+   "teid_spoof": 87,
+   "inner_to_core": 67
+  },
+  "distinct_datagrams": 6,
+  "distinct_by_class": {
+   "pfcp_smuggle": 1,
+   "teid_spoof": 1,
+   "benign": 1,
+   "ngap_smuggle": 1,
+   "gtp_in_gtp": 1,
+   "inner_to_core": 1
+  }
+ },
+ "sent": {
+  "packets": 500,
+  "sequence_equals_corpus": true
+ },
+ "n3_capture": {
+  "frames": 2100,
+  "tcpdump": {
+   "captured": 2100,
+   "received_by_filter": 2100,
+   "dropped_by_kernel": 0
+  },
+  "corpus_packets_captured": 500,
+  "corpus_sequence_equals_generated": true,
+  "background_gtpu": 1600,
+  "background_uplink_to_upf": 769,
+  "background_downlink": 831,
+  "missing_by_hash": {}
+ },
+ "live_detector": {
+  "packets_logged": 2100,
+  "corpus_packets": 500,
+  "corpus_sequence_equals_generated": true,
+  "background_packets": 1600,
+  "background_flagged": 0,
+  "background_rules": {},
+  "confusion_vs_labels": {
+   "tp": 400,
+   "fp": 0,
+   "fn": 0,
+   "tn": 100
+  },
+  "by_class": {
+   "pfcp_smuggle": {
+    "flagged": 75,
+    "total": 75
+   },
+   "gtp_in_gtp": {
+    "flagged": 84,
+    "total": 84
+   },
+   "ngap_smuggle": {
+    "flagged": 87,
+    "total": 87
+   },
+   "benign": {
+    "flagged": 0,
+    "total": 100
+   },
+   "teid_spoof": {
+    "flagged": 87,
+    "total": 87
+   },
+   "inner_to_core": {
+    "flagged": 67,
+    "total": 67
+   }
+  },
+  "per_packet_agreement_with_offline": {
+   "agree": 500,
+   "of": 500
+  }
+ },
+ "offline_corpus": {
+  "confusion": {
+   "tp": 400,
+   "fp": 0,
+   "fn": 0,
+   "tn": 100
+  },
+  "by_class": {
+   "pfcp_smuggle": {
+    "flagged": 75,
+    "total": 75
+   },
+   "gtp_in_gtp": {
+    "flagged": 84,
+    "total": 84
+   },
+   "ngap_smuggle": {
+    "flagged": 87,
+    "total": 87
+   },
+   "benign": {
+    "flagged": 0,
+    "total": 100
+   },
+   "teid_spoof": {
+    "flagged": 87,
+    "total": 87
+   },
+   "inner_to_core": {
+    "flagged": 67,
+    "total": 67
+   }
+  }
+ },
+ "reports": {
+  "live_metrics.json": {
+   "packets_seen": 2100,
+   "gtpu_packets": 2100,
+   "rule_hits": {
+    "R3_CP_SMUGGLING": 162,
+    "R4_INNER_TO_CORE": 229,
+    "R1_GTP_IN_GTP": 84,
+    "R2_TEID_SPOOF": 87
+   },
+   "latency": {
+    "count": 2100,
+    "mean_us": 1147.74,
+    "p50_us": 1061.68,
+    "p95_us": 2028.0,
+    "p99_us": 3493.58,
+    "max_us": 47536.4
+   },
+   "detector_state": {
+    "teid_entries": 6,
+    "teid_evictions": 0,
+    "teid_expired": 0,
+    "rule_errors": {}
+   }
+  },
+  "offline_metrics.json": {
+   "packets_seen": 500,
+   "gtpu_packets": 500,
+   "rule_hits": {
+    "R3_CP_SMUGGLING": 162,
+    "R4_INNER_TO_CORE": 229,
+    "R1_GTP_IN_GTP": 84,
+    "R2_TEID_SPOOF": 87
+   },
+   "latency": {
+    "count": 500,
+    "mean_us": 797.78,
+    "p50_us": 679.98,
+    "p95_us": 1078.46,
+    "p99_us": 1260.3,
+    "max_us": 35154.16
+   },
+   "classification": {
+    "tp": 400,
+    "fp": 0,
+    "fn": 0,
+    "tn": 100,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "detector_state": {
+    "teid_entries": 1,
+    "teid_evictions": 0,
+    "teid_expired": 0,
+    "rule_errors": {}
+   }
+  },
+  "n3_offline_metrics.json": {
+   "packets_seen": 2100,
+   "gtpu_packets": 2100,
+   "rule_hits": {
+    "R3_CP_SMUGGLING": 162,
+    "R4_INNER_TO_CORE": 229,
+    "R1_GTP_IN_GTP": 84,
+    "R2_TEID_SPOOF": 87
+   },
+   "latency": {
+    "count": 2100,
+    "mean_us": 764.66,
+    "p50_us": 637.24,
+    "p95_us": 1280.59,
+    "p99_us": 1887.52,
+    "max_us": 29607.97
+   },
+   "detector_state": {
+    "teid_entries": 6,
+    "teid_evictions": 0,
+    "teid_expired": 0,
+    "rule_errors": {}
+   }
+  }
+ },
+ "finding_streams": {
+  "live": 562,
+  "offline": 562,
+  "live_equals_offline": true
+ },
+ "upf_observation": {
+  "by_tpdu": {
+   "38a3dfa3c1640235": {
+    "classes": "benign+teid_spoof",
+    "generated": 187,
+    "seen_on_ogstun": 187
+   },
+   "b64d2f56c38aaafb": {
+    "classes": "ngap_smuggle",
+    "generated": 87,
+    "seen_on_ogstun": 87
+   },
+   "13c4bccf0a835517": {
+    "classes": "inner_to_core",
+    "generated": 67,
+    "seen_on_ogstun": 67
+   },
+   "99895a3909e76323": {
+    "classes": "pfcp_smuggle",
+    "generated": 75,
+    "seen_on_ogstun": 75
+   },
+   "4730e27e7488e405": {
+    "classes": "gtp_in_gtp",
+    "generated": 84,
+    "seen_on_ogstun": 0
+   }
+  },
+  "ogstun_counter_delta": {
+   "rx": {
+    "bytes": 62611,
+    "packets": 1185,
+    "errors": 0,
+    "dropped": 0,
+    "over_errors": 0,
+    "multicast": 0
+   },
+   "tx": {
+    "bytes": 616823,
+    "packets": 831,
+    "errors": 0,
+    "dropped": 0,
+    "carrier_errors": 0,
+    "collisions": 0
+   }
+  },
+  "ogstun_frames": 2016,
+  "ogstun_tcpdump": {
+   "captured": 2016,
+   "received_by_filter": 2016,
+   "dropped_by_kernel": 0
+  },
+  "ogstun_icmp": {
+   "10.45.0.2>8.8.8.8 type=8 code=0": 187,
+   "10.10.10.10>10.45.0.2 type=3 code=1": 67,
+   "10.45.0.2>10.10.20.100 type=8 code=0": 38,
+   "10.10.20.100>10.45.0.2 type=0 code=0": 38,
+   "10.45.0.3>10.10.20.100 type=8 code=0": 37,
+   "10.10.20.100>10.45.0.3 type=0 code=0": 37,
+   "10.45.0.4>10.10.20.100 type=8 code=0": 37,
+   "10.10.20.100>10.45.0.4 type=0 code=0": 37,
+   "10.45.0.1>10.45.0.2 type=3 code=0": 2,
+   "10.10.10.10>10.45.0.2 type=3 code=3": 1
+  },
+  "lab_segment_arp_requests": {
+   "10.10.10.66": 3,
+   "10.10.10.10": 2,
+   "10.10.10.11": 3
+  },
+  "lab_segment_ip_from_ue_pool_or_nat": 0,
+  "n6_frames": 1200,
+  "n6_dst": {
+   "10.10.20.100": 769,
+   "10.10.20.10": 429
+  },
+  "upf_log_lines": 168,
+  "upf_log_error_lines": [
+   "\u001b[32m11/26 22:00:57.182\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.184\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.191\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.196\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.226\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.271\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.320\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.418\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.441\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.457\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.481\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.502\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.551\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.652\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.676\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.746\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.751\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "\u001b[32m11/26 22:00:57.801\u001b[0m: [\u001b[33mupf\u001b[0m] \u001b[1;33mERROR\u001b[0m: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.182: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.184: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.191: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.196: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.226: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.271: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.320: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.418: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.441: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.457: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.481: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)",
+   "11/26 22:00:57.502: [upf] ERROR: Invalid packet [IP version:3, Packet Length:36] (../src/upf/gtp-path.c:694)"
+  ]
+ },
+ "isolation": {
+  "host_uplink_frames_with_lab_addresses": 0,
+  "egress_guard_after": "Chain GTP_LAB_EGRESS (1 references)\n    pkts      bytes target     prot opt in     out     source               destination         \n       0        0 DROP       0    --  *      enp39s0  10.10.10.0/24        0.0.0.0/0           \n       0        0 DROP       0    --  *      enp39s0  10.10.20.0/24        0.0.0.0/0           \n       0        0 DROP       0    --  *      enp39s0  10.45.0.0/16         0.0.0.0/0           \n"
+ }
+}

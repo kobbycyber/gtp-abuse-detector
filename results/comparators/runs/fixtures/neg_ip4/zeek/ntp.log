@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	ntp
+#open	2026-11-26-21-23-27
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	version	mode	stratum	poll	precision	root_delay	root_disp	ref_id	ref_time	org_time	rec_time	xmt_time	num_exts
+#types	time	string	addr	port	addr	port	count	count	count	interval	interval	interval	interval	string	time	time	time	time	count
+1800000822.000000	CQyIK01lX51WJl0Qng	10.45.0.13	23220	203.0.113.9	123	2	5	43	0.000000	0.000000	-29541.296417	-1181.407104	71.51.0.194	-805675350.438791	2061373150.228381	-1653076548.071988	-778671197.185446	0
+1800000833.000000	CpckRF1IX3uRksxXQj	10.45.0.17	8287	203.0.113.9	123	5	0	-	-	-	-	-	-	-	-	-	-	0
+#close	2026-11-26-21-23-27

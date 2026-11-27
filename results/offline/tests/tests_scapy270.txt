@@ -1,0 +1,68 @@
+................................................................         [100%]
+==================================== PASSES ====================================
+=========================== short test summary info ============================
+PASSED tests/test_baseline.py::test_naive_misses_gtp_in_gtp
+PASSED tests/test_baseline.py::test_robust_beats_naive_on_recall
+PASSED tests/test_baseline.py::test_naive_and_robust_agree_on_non_reparse_rules
+PASSED tests/test_benign.py::test_realistic_benign_zero_fp_with_allowlist
+PASSED tests/test_benign.py::test_benign_fp_only_from_handover_without_allowlist
+PASSED tests/test_benign.py::test_unstructured_pdu_never_flagged
+PASSED tests/test_benign.py::test_handover_suppressed_with_allowlist_flagged_without
+PASSED tests/test_evasions.py::test_every_evasion_matches_expectation
+PASSED tests/test_evasions.py::test_at_least_the_expected_robustness_wins
+PASSED tests/test_parsing_robustness.py::test_gate_uses_ts29281_message_types[31-True]
+PASSED tests/test_parsing_robustness.py::test_gate_uses_ts29281_message_types[253-True]
+PASSED tests/test_parsing_robustness.py::test_gate_uses_ts29281_message_types[27-False]
+PASSED tests/test_parsing_robustness.py::test_gate_uses_ts29281_message_types[255-True]
+PASSED tests/test_parsing_robustness.py::test_gate_uses_ts29281_message_types[254-True]
+PASSED tests/test_parsing_robustness.py::test_gate_uses_ts29281_message_types[26-True]
+PASSED tests/test_parsing_robustness.py::test_gate_uses_ts29281_message_types[1-True]
+PASSED tests/test_parsing_robustness.py::test_gate_uses_ts29281_message_types[2-True]
+PASSED tests/test_parsing_robustness.py::test_bytes_after_outer_message_do_not_hide_bare_nesting[0]
+PASSED tests/test_parsing_robustness.py::test_bytes_after_outer_message_do_not_hide_bare_nesting[4]
+PASSED tests/test_parsing_robustness.py::test_bytes_after_outer_message_do_not_hide_bare_nesting[5]
+PASSED tests/test_parsing_robustness.py::test_bytes_after_outer_message_do_not_hide_bare_nesting[18]
+PASSED tests/test_parsing_robustness.py::test_bytes_after_outer_message_do_not_hide_bare_nesting[64]
+PASSED tests/test_parsing_robustness.py::test_junk_inside_outer_tpdu_after_nested_message_is_a_blind_spot
+PASSED tests/test_parsing_robustness.py::test_findings_over_ipv6_transport_name_the_tunnel_endpoints
+PASSED tests/test_parsing_robustness.py::test_ipv4_transport_attribution_unchanged
+PASSED tests/test_parsing_robustness.py::test_inner_ipv6_sctp_and_core_destination
+PASSED tests/test_parsing_robustness.py::test_icmp_error_quoting_control_port_is_not_r3[8805]
+PASSED tests/test_parsing_robustness.py::test_icmp_error_quoting_control_port_is_not_r3[2123]
+PASSED tests/test_parsing_robustness.py::test_icmp_error_quoting_control_port_is_not_r3[2152]
+PASSED tests/test_parsing_robustness.py::test_teid_state_is_bounded_and_counts_evictions
+PASSED tests/test_parsing_robustness.py::test_teid_idle_timeout_rebinds_silently
+PASSED tests/test_parsing_robustness.py::test_rule_exceptions_are_counted
+PASSED tests/test_parsing_robustness.py::test_reparse_ablation_changes_only_bare_nested_recovery
+PASSED tests/test_parsing_robustness.py::test_naive_and_ablation_differ_on_r1_acceptance
+PASSED tests/test_parsing_robustness.py::test_undefined_rates_are_none_not_zero
+PASSED tests/test_parsing_robustness.py::test_random_payload_with_ipv4_nibble_and_sctp_byte_is_not_r3
+PASSED tests/test_parsing_robustness.py::test_deliverable_inner_packets_still_match
+PASSED tests/test_parsing_robustness.py::test_inner_ipv4_with_bad_checksum_or_length_is_not_ip
+PASSED tests/test_parsing_robustness.py::test_strict_r1_requires_deliverable_nested_payload
+PASSED tests/test_parsing_robustness.py::test_strict_mode_does_not_search_a_guessed_ppp_layer_for_ip
+PASSED tests/test_pcap_labels.py::test_pcap_writes_metrics_for_valid_inputs[None]
+PASSED tests/test_pcap_labels.py::test_pcap_writes_metrics_for_valid_inputs[[false]]
+PASSED tests/test_pcap_labels.py::test_pcap_rejects_invalid_labels_without_metrics[[]-more packets than the 0 labels supplied]
+PASSED tests/test_pcap_labels.py::test_pcap_rejects_invalid_labels_without_metrics[[false, false]-PCAP packet count (1) differs from the supplied label count (2)]
+PASSED tests/test_pcap_labels.py::test_pcap_rejects_invalid_labels_without_metrics[["false"]-JSON list of booleans]
+PASSED tests/test_pcap_labels.py::test_pcap_rejects_invalid_labels_without_metrics[[0]-JSON list of booleans]
+PASSED tests/test_pcap_labels.py::test_pcap_rejects_invalid_labels_without_metrics[{}-JSON list of booleans]
+PASSED tests/test_pcap_labels.py::test_pcap_rejects_invalid_labels_without_metrics[[-Cannot read the labels file]
+PASSED tests/test_reproducibility.py::test_corpus_is_byte_reproducible_across_runs
+PASSED tests/test_reproducibility.py::test_different_seeds_give_different_corpora
+PASSED tests/test_reproducibility.py::test_latency_timer_covers_dissection
+PASSED tests/test_rules.py::test_benign_clean
+PASSED tests/test_rules.py::test_gtp_in_gtp
+PASSED tests/test_rules.py::test_teid_spoof
+PASSED tests/test_rules.py::test_pfcp_smuggle
+PASSED tests/test_rules.py::test_ngap_smuggle
+PASSED tests/test_rules.py::test_inner_to_core
+PASSED tests/test_rules.py::test_detector_survives_garbage
+PASSED tests/test_rules.py::test_gtp_in_gtp_gpdu_outer
+PASSED tests/test_rules.py::test_outer_extension_header_does_not_hide_nesting
+PASSED tests/test_rules.py::test_benign_gpdu_inner_ip_clean
+PASSED tests/test_rules.py::test_teid_spoof_rogue_cannot_take_ownership
+PASSED tests/test_rules.py::test_teid_scoped_by_receiving_endpoint
+PASSED tests/test_rules.py::test_live_attack_corpus_scores_clean
+64 passed in 3.42s

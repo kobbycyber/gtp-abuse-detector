@@ -1,0 +1,96 @@
+{
+  "sources": [
+    "/home/ubuntu/data/5g-cgad/gtp_malformed/**/*.pcap"
+  ],
+  "label": "attack",
+  "config": {
+    "core_ips": "10.42.0.64,10.42.0.208",
+    "gnb_ips": "(none: strict R2)"
+  },
+  "frames": 353928,
+  "gtpu_packets": 353136,
+  "decode_errors": 0,
+  "prefilter_skipped_frames": 792,
+  "files": 5,
+  "members_read": 5,
+  "members": [
+    "/home/ubuntu/data/5g-cgad/gtp_malformed/raw/capture_20250408_103225.pcap",
+    "/home/ubuntu/data/5g-cgad/gtp_malformed/raw/capture_20250408_103731.pcap",
+    "/home/ubuntu/data/5g-cgad/gtp_malformed/raw/capture_20250408_104255.pcap",
+    "/home/ubuntu/data/5g-cgad/gtp_malformed/raw/capture_20250408_104820.pcap",
+    "/home/ubuntu/data/5g-cgad/gtp_malformed/raw/capture_20250408_105345.pcap"
+  ],
+  "flagged": {
+    "engine": 176903,
+    "ablation": 176903,
+    "naive": 176903
+  },
+  "flagged_fraction": {
+    "engine": 0.500948643015722,
+    "ablation": 0.500948643015722,
+    "naive": 0.500948643015722
+  },
+  "flagged_wilson95": {
+    "engine": [
+      0.49929954421478423,
+      0.5025977211779625
+    ],
+    "ablation": [
+      0.49929954421478423,
+      0.5025977211779625
+    ],
+    "naive": [
+      0.49929954421478423,
+      0.5025977211779625
+    ]
+  },
+  "rule_hits": {
+    "engine": {
+      "R2_TEID_SPOOF": 176903
+    },
+    "ablation": {
+      "R2_TEID_SPOOF": 176903
+    },
+    "naive": {
+      "R2_TEID_SPOOF": 176903
+    }
+  },
+  "overlap_engine_ablation_naive": {
+    "000": 176233,
+    "111": 176903
+  },
+  "census_tpdu_form": {
+    "msg_1": 176913,
+    "msg_2": 176223
+  },
+  "census_outer_extension_chains": {
+    "none": 353136
+  },
+  "outer_ipv6_transport": 0,
+  "state": {
+    "engine": {
+      "teid_entries": 31920,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "ablation": {
+      "teid_entries": 31920,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "naive": {
+      "teid_entries": 31920,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    }
+  },
+  "seconds": 246.3,
+  "env": {
+    "python": "3.12.3",
+    "scapy": "2.7.0",
+    "host": "ip-10-216-0-61"
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "sources": [
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/*.pcap"
+  ],
+  "label": "attack",
+  "config": {
+    "core_ips": "10.42.0.64,10.42.0.208",
+    "gnb_ips": "(none: strict R2)"
+  },
+  "frames": 906249,
+  "gtpu_packets": 878333,
+  "decode_errors": 0,
+  "prefilter_skipped_frames": 27916,
+  "files": 68,
+  "members_read": 83,
+  "members": [
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_124327.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_124832.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_125337.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_125842.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_130347.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_130851.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_151857.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_152401.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_152907.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_153411.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_153918.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_154423.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_154929.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_155434.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_155941.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_160445.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_160951.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_161456.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_162003.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_162507.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_163014.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_163519.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_164025.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_164530.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_165036.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_165541.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_170047.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_170552.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_171058.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_171603.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_172107.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_172612.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_173117.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_201126.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_201630.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_202135.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_202640.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_203146.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_203651.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_204157.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_204702.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_205209.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_205714.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_210220.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_210725.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_211232.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_211736.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_212243.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_212748.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_213255.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_213759.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_214306.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_214810.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_215317.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_215821.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_220326.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_220831.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_221335.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_221840.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_222345.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_222851.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250616_223356.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_073434.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_073934.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_074434.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_074934.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_075434.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_075934.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_080434.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_080934.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_081434.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_081934.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_082434.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_082934.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_083435.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_083935.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_084436.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_084940.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_085440.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_085940.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_090441.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_090942.pcap",
+    "/home/ubuntu/data/5g-cgad/brute_force_attack/pcap_files_g_pdu_messages/capture_20250814_091444.pcap"
+  ],
+  "flagged": {
+    "engine": 56002,
+    "ablation": 56002,
+    "naive": 56002
+  },
+  "flagged_fraction": {
+    "engine": 0.06375941698649601,
+    "ablation": 0.06375941698649601,
+    "naive": 0.06375941698649601
+  },
+  "flagged_wilson95": {
+    "engine": [
+      0.0632503654178409,
+      0.06427228440388455
+    ],
+    "ablation": [
+      0.0632503654178409,
+      0.06427228440388455
+    ],
+    "naive": [
+      0.0632503654178409,
+      0.06427228440388455
+    ]
+  },
+  "rule_hits": {
+    "engine": {
+      "R2_TEID_SPOOF": 56002
+    },
+    "ablation": {
+      "R2_TEID_SPOOF": 56002
+    },
+    "naive": {
+      "R2_TEID_SPOOF": 56002
+    }
+  },
+  "overlap_engine_ablation_naive": {
+    "000": 822331,
+    "111": 56002
+  },
+  "census_tpdu_form": {
+    "msg_1": 411859,
+    "msg_2": 466474
+  },
+  "census_outer_extension_chains": {
+    "none": 878333
+  },
+  "outer_ipv6_transport": 0,
+  "state": {
+    "engine": {
+      "teid_entries": 337512,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "ablation": {
+      "teid_entries": 337512,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "naive": {
+      "teid_entries": 337512,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    }
+  },
+  "seconds": 947.4,
+  "env": {
+    "python": "3.12.3",
+    "scapy": "2.7.0",
+    "host": "ip-10-216-0-61"
+  }
+}
