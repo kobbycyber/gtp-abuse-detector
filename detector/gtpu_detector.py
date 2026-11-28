@@ -130,7 +130,7 @@ def run_live(args):
           file=sys.stderr)
 
     # A periodic stats line on stdout, separate from per-finding lines, so a
-    # downstream consumer (e.g. viz/server.py) can show "still alive, N
+    # downstream consumer can show "still alive, N
     # packets seen" between findings rather than only at shutdown, when the
     # final summary block below is printed to stderr.
     stop_heartbeat = threading.Event()
@@ -215,7 +215,7 @@ def main():
     common.add_argument("--ue-prefix", default="10.45.", help="UE pool prefix")
     common.add_argument("--json", action="store_true", help="emit JSON lines")
     common.add_argument("--metrics-out", help="write metrics JSON to this path")
-    common.add_argument("--per-packet-out", help="write one JSON decision record per packet ")
+    common.add_argument("--per-packet-out", help="write one JSON decision record per packet")
     common.add_argument("--max-teid-state", type=int, help="cap on R2 associations (LRU eviction)")
     common.add_argument("--teid-idle-timeout", type=float, help="forget an R2 association after N idle seconds")
     common.add_argument("--no-reparse", action="store_true",

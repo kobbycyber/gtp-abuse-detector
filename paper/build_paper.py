@@ -720,7 +720,7 @@ table("Payload-recovery gate and structural inner-IP check. All conditions apply
 Hd("5.3. Structural inner-IP check", 2)
 P("Unstructured sessions carry arbitrary octets, and one random T-PDU in sixteen begins with the IPv4 version "
   "nibble. A check that trusts the nibble reads such payloads as IP and lets the rules act on random protocol and "
-  f"address fields. For example, a random T-PDU beginning 0x4X with octet 9 equal to 132 looks like SCTP, with a "
+  f"address fields. For example, a random T-PDU beginning 0x4X whose protocol byte (offset 9) is 132 looks like SCTP, with a "
   f"first-order probability of 1/16 × 1/256 ≈ {sci(first_order)}. The detector therefore treats a T-PDU as IP only "
   "if it is one datagram that a receiving IP stack would accept (Table 2), and a nested header satisfies R1 only if "
   "its own T-PDU passes the same check. Section 7.5 measures the effect.")
@@ -914,7 +914,7 @@ table("Synthetic corpora: detector, recovery-disabled ablation and decoded-layer
       "over the packets scored.",
       ["Corpus", "Attack / benign", "Detector recall", "Detector false-positive rate", "Ablation recall", "Baseline recall"],
       [[f"Development, seed 1337", f"{n(dev_att)} / {n(dev_ben)}", f"1.0 ({ci(lo, hi)})", f"0 ({ci(flo, fhi)})", "–", f"{naive_dev['recall']:.1f}"],
-       [f"Development, {nseeds_dev} seeds", f"{n(nseeds_dev * dev_att)} / {n(nseeds_dev * dev_ben)}", f"1.0 ({ci(lo5, hi5)})", f"0 ({ci(flo5, fhi5)})", "–", f"{naive_dev['recall']:.1f}"],
+       [f"Development, {nseeds_dev} seeds", f"{n(nseeds_dev * dev_att)} / {n(nseeds_dev * dev_ben)}", f"1.0 ({ci(lo5, hi5)})", f"0 ({ci(flo5, fhi5)})", "–", "–"],
        ["Held-out, plain outer header", f"{n(ho_att)} / {n(ho_ben)}", f"1.0 ({ci(*rw)})", f"0 ({ci(*fw)})", f"{abl_tp / ho_att:.1f} ({ci(*aw, nd=3)})", f"{hp['naive']['recall']:.1f}"],
        ["Held-out, PDU Session Container", f"{n(ho_att)} / {n(ho_ben)}", f"1.0 ({ci(*he['robust']['recall_wilson95'])})", f"0 ({ci(*he['robust']['fpr_wilson95'])})", f"{ae['ablation']['pooled_packet_level']['tp'] / ho_att:.1f} ({ci(*ae['ablation']['pooled_packet_level']['recall_wilson95'], nd=3)})", f"{he['naive']['recall']:.1f}"],
        ["Held-out bare-nested class, each framing", f"{n(bare_ho['total'])} / –", f"1.0 ({ci(*bw)})", "–", f"0 ({ci(*abw)})", "0"],
