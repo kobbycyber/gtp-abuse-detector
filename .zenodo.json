@@ -1,0 +1,13 @@
+{
+  "title": "gtp-abuse-detector: passive detection of bare-nested GTP-U",
+  "description": "Rule-based passive detector for bare-nested GTP-U on the 5G N3 interface, with an isolated Open5GS/UERANSIM testbed, a seeded labelled-corpus generator, the offline/live/comparator evaluation, and the result files behind the paper.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "v2.0.0",
+  "creators": [
+    {"name": "Fiagbor, Joseph Kwabena", "orcid": "0009-0001-6143-0392", "affiliation": "Kwame Nkrumah University of Science and Technology"},
+    {"name": "Kornyo, Oliver", "affiliation": "Kwame Nkrumah University of Science and Technology"}
+  ],
+  "keywords": ["5G core network", "GTP-U", "user plane security", "packet dissection", "intrusion detection", "tunnelling"]
+}

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "gtp-abuse-detector: passive detection of bare-nested GTP-U"
+version: v2.0.0
+license: MIT
+repository-code: "https://github.com/kobbycyber/gtp-abuse-detector"
+authors:
+  - family-names: Fiagbor
+    given-names: Joseph Kwabena
+    orcid: "https://orcid.org/0009-0001-6143-0392"
+    affiliation: "Kwame Nkrumah University of Science and Technology"
+  - family-names: Kornyo
+    given-names: Oliver
+    affiliation: "Kwame Nkrumah University of Science and Technology"
+keywords:
+  - 5G core network
+  - GTP-U
+  - user plane security
+  - intrusion detection
+  - tunnelling
