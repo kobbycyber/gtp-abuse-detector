@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "gtp-abuse-detector: passive detection of bare-nested GTP-U"
 version: v2.0.0
+doi: 10.5281/zenodo.25723866
 license: MIT
 repository-code: "https://github.com/kobbycyber/gtp-abuse-detector"
 authors:
@@ -18,3 +19,10 @@ keywords:
   - user plane security
   - intrusion detection
   - tunnelling
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25723867
+    description: "Release v2.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25723866
+    description: "Concept DOI (all versions)"
