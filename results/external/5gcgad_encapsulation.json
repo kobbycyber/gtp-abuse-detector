@@ -1,0 +1,100 @@
+{
+  "sources": [
+    "/home/ubuntu/data/5g-cgad/gtp_encapsulation/**/*.pcap"
+  ],
+  "label": "attack",
+  "config": {
+    "core_ips": "10.42.0.64,10.42.0.208",
+    "gnb_ips": "(none: strict R2)"
+  },
+  "frames": 291474,
+  "gtpu_packets": 290225,
+  "decode_errors": 0,
+  "prefilter_skipped_frames": 1249,
+  "files": 8,
+  "members_read": 8,
+  "members": [
+    "/home/ubuntu/data/5g-cgad/gtp_encapsulation/raw/capture_20250414_100545.pcap",
+    "/home/ubuntu/data/5g-cgad/gtp_encapsulation/raw/capture_20250414_101050.pcap",
+    "/home/ubuntu/data/5g-cgad/gtp_encapsulation/raw/capture_20250414_101603.pcap",
+    "/home/ubuntu/data/5g-cgad/gtp_encapsulation/raw/capture_20250416_080657.pcap",
+    "/home/ubuntu/data/5g-cgad/gtp_encapsulation/raw/capture_20250416_081208.pcap",
+    "/home/ubuntu/data/5g-cgad/gtp_encapsulation/raw/capture_20250416_081720.pcap",
+    "/home/ubuntu/data/5g-cgad/gtp_encapsulation/raw/capture_20250416_082227.pcap",
+    "/home/ubuntu/data/5g-cgad/gtp_encapsulation/raw/capture_20250416_082738.pcap"
+  ],
+  "flagged": {
+    "engine": 290225,
+    "ablation": 290225,
+    "naive": 290225
+  },
+  "flagged_fraction": {
+    "engine": 1.0,
+    "ablation": 1.0,
+    "naive": 1.0
+  },
+  "flagged_wilson95": {
+    "engine": [
+      0.999986764034677,
+      1.0
+    ],
+    "ablation": [
+      0.999986764034677,
+      1.0
+    ],
+    "naive": [
+      0.999986764034677,
+      1.0
+    ]
+  },
+  "rule_hits": {
+    "engine": {
+      "R1_GTP_IN_GTP": 266881,
+      "R3_CP_SMUGGLING": 290225
+    },
+    "ablation": {
+      "R1_GTP_IN_GTP": 266881,
+      "R3_CP_SMUGGLING": 290225
+    },
+    "naive": {
+      "R1_GTP_IN_GTP": 290225,
+      "R3_CP_SMUGGLING": 290225
+    }
+  },
+  "overlap_engine_ablation_naive": {
+    "111": 290225
+  },
+  "census_tpdu_form": {
+    "ip_wrapped_gtpu": 290225
+  },
+  "census_outer_extension_chains": {
+    "0x85": 290225
+  },
+  "outer_ipv6_transport": 0,
+  "state": {
+    "engine": {
+      "teid_entries": 1,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "ablation": {
+      "teid_entries": 1,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    },
+    "naive": {
+      "teid_entries": 1,
+      "teid_evictions": 0,
+      "teid_expired": 0,
+      "rule_errors": {}
+    }
+  },
+  "seconds": 2537.3,
+  "env": {
+    "python": "3.12.3",
+    "scapy": "2.7.0",
+    "host": "ip-10-216-0-61"
+  }
+}

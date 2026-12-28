@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	tunnel
+#open	2026-11-26-21-23-52
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	tunnel_type	action
+#types	time	string	addr	port	addr	port	enum	enum
+1800000840.000000	C2Ljx63jPia4U9nCug	10.10.10.20	2152	10.10.10.10	2152	Tunnel::GTPv1	Tunnel::DISCOVER
+1800000879.000000	C2Ljx63jPia4U9nCug	10.10.10.20	2152	10.10.10.10	2152	Tunnel::GTPv1	Tunnel::CLOSE
+#close	2026-11-26-21-23-52

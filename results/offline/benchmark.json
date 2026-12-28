@@ -1,0 +1,220 @@
+{
+  "config": {
+    "seeds": [
+      1337,
+      1,
+      2,
+      3,
+      4
+    ],
+    "benign": 600,
+    "per_class": 120,
+    "primary_seed": 1337,
+    "corpus_packets": 1320
+  },
+  "packets_seen": 1320,
+  "gtpu_packets": 1320,
+  "rule_hits": {
+    "R4_INNER_TO_CORE": 360,
+    "R3_CP_SMUGGLING": 240,
+    "R2_TEID_SPOOF": 120,
+    "R1_GTP_IN_GTP": 120
+  },
+  "latency": {
+    "count": 1320,
+    "mean_us": 163.2,
+    "p50_us": 143.96,
+    "p95_us": 309.04,
+    "p99_us": 349.54,
+    "max_us": 923.47
+  },
+  "classification": {
+    "tp": 600,
+    "fp": 0,
+    "fn": 0,
+    "tn": 720,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "false_positive_rate": 0.0
+  },
+  "recall_by_class": {
+    "gtp_in_gtp": 1.0,
+    "inner_to_core": 1.0,
+    "ngap_smuggle": 1.0,
+    "pfcp_smuggle": 1.0,
+    "teid_spoof": 1.0
+  },
+  "fp_by_benign_category": {},
+  "baseline_naive": {
+    "classification": {
+      "tp": 480,
+      "fp": 0,
+      "fn": 120,
+      "tn": 720,
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "false_positive_rate": 0.0
+    },
+    "recall_by_class": {
+      "gtp_in_gtp": 0.0,
+      "inner_to_core": 1.0,
+      "ngap_smuggle": 1.0,
+      "pfcp_smuggle": 1.0,
+      "teid_spoof": 1.0
+    }
+  },
+  "r2_ablation": {
+    "with_gnb_allowlist": {
+      "false_positive_rate": 0.0,
+      "fp": 0,
+      "fp_by_benign_category": {}
+    },
+    "without_gnb_allowlist": {
+      "false_positive_rate": 0.0083,
+      "fp": 6,
+      "fp_by_benign_category": {
+        "handover": 6
+      }
+    }
+  },
+  "stability_across_seeds": {
+    "precision": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "recall": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "f1": {
+      "mean": 1.0,
+      "std": 0.0,
+      "min": 1.0,
+      "max": 1.0
+    },
+    "false_positive_rate": {
+      "mean": 0.0,
+      "std": 0.0,
+      "min": 0.0,
+      "max": 0.0
+    }
+  },
+  "evasion_suite": {
+    "rows": [
+      {
+        "name": "r1_ipv6_inner",
+        "target_rule": "R1_GTP_IN_GTP",
+        "expected_detect": true,
+        "detected": true,
+        "consistent": true,
+        "rationale": "nested tunnel carries IPv6 inner; robust reparse must handle v6"
+      },
+      {
+        "name": "r1_outer_ext_header",
+        "target_rule": "R1_GTP_IN_GTP",
+        "expected_detect": true,
+        "detected": true,
+        "consistent": true,
+        "rationale": "outer GTP-U extension header shifts inner offset"
+      },
+      {
+        "name": "r1_generic_gtp_nested",
+        "target_rule": "R1_GTP_IN_GTP",
+        "expected_detect": true,
+        "detected": true,
+        "consistent": true,
+        "rationale": "nested header dissects as generic GTP, not GTP-U"
+      },
+      {
+        "name": "r1_noise_no_inner_ip",
+        "target_rule": "R1_GTP_IN_GTP",
+        "expected_detect": false,
+        "detected": false,
+        "consistent": true,
+        "rationale": "GTP-looking bytes but no routable inner IP -> must NOT flag"
+      },
+      {
+        "name": "r1_outer_trailer",
+        "target_rule": "R1_GTP_IN_GTP",
+        "expected_detect": true,
+        "detected": true,
+        "consistent": true,
+        "rationale": "bytes beyond the outer Length field must not hide the nested header"
+      },
+      {
+        "name": "r1_inner_trailer",
+        "target_rule": "R1_GTP_IN_GTP",
+        "expected_detect": false,
+        "detected": false,
+        "consistent": true,
+        "rationale": "junk after the nested message inside the outer T-PDU defeats the length gate"
+      },
+      {
+        "name": "r2_unseen_teid",
+        "target_rule": "R2_TEID_SPOOF",
+        "expected_detect": false,
+        "detected": false,
+        "consistent": true,
+        "rationale": "rogue owns a never-before-seen TEID; nothing to conflict with"
+      },
+      {
+        "name": "r2_spoofed_source_ip",
+        "target_rule": "R2_TEID_SPOOF",
+        "expected_detect": false,
+        "detected": false,
+        "consistent": true,
+        "rationale": "attacker forges gNB source IP -> (TEID,src) invariant preserved"
+      },
+      {
+        "name": "r3_nonstandard_port",
+        "target_rule": "R3_CP_SMUGGLING",
+        "expected_detect": false,
+        "detected": false,
+        "consistent": true,
+        "rationale": "PFCP moved off port 8805 -> port heuristic misses it"
+      },
+      {
+        "name": "r3_pfcp_standard",
+        "target_rule": "R3_CP_SMUGGLING",
+        "expected_detect": true,
+        "detected": true,
+        "consistent": true,
+        "rationale": "PFCP on standard port -> must be detected"
+      },
+      {
+        "name": "r3_sctp_inner",
+        "target_rule": "R3_CP_SMUGGLING",
+        "expected_detect": true,
+        "detected": true,
+        "consistent": true,
+        "rationale": "SCTP inner -> must be detected"
+      },
+      {
+        "name": "r4_unlisted_core_nf",
+        "target_rule": "R4_INNER_TO_CORE",
+        "expected_detect": false,
+        "detected": false,
+        "consistent": true,
+        "rationale": "targets a core NF IP not in the configured core set"
+      },
+      {
+        "name": "r4_listed_core_nf",
+        "target_rule": "R4_INNER_TO_CORE",
+        "expected_detect": true,
+        "detected": true,
+        "consistent": true,
+        "rationale": "targets a known core NF -> must be detected"
+      }
+    ],
+    "mismatches": 0,
+    "robustness_wins": 7,
+    "documented_blind_spots": 5,
+    "correct_silence": 1
+  }
+}

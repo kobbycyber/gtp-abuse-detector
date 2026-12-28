@@ -1,0 +1,15 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	dns
+#open	2026-11-26-21-13-12
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	proto	trans_id	rtt	query	qclass	qclass_name	qtype	qtype_name	rcode	rcode_name	AA	TC	RD	RA	Z	answers	TTLs	rejected	opcode	opcode_name
+#types	time	string	addr	port	addr	port	enum	count	interval	string	count	string	count	string	count	string	bool	bool	bool	bool	count	vector[string]	vector[interval]	bool	count	string
+1795727424.132529	CrC2uQv85pCFXCbs7	10.45.0.25	35897	1.1.1.1	53	udp	4660	-	example.com	1	C_INTERNET	1	A	-	-	F	F	T	F	0	-	-	F	0	query
+1795727424.133432	CfCegz4ONvk0Qmdljf	10.45.0.23	41421	1.1.1.1	53	udp	4660	-	example.com	1	C_INTERNET	1	A	-	-	F	F	T	F	0	-	-	F	0	query
+1795727424.136240	C7G4Fp1QqWfJVMxhRe	10.45.0.16	34371	8.8.8.8	53	udp	4660	-	example.com	1	C_INTERNET	1	A	-	-	F	F	T	F	0	-	-	F	0	query
+1795727424.136802	C0Nu6J1ZvwCpG1W777	10.45.0.20	55295	1.1.1.1	53	udp	4660	-	example.com	1	C_INTERNET	1	A	-	-	F	F	T	F	0	-	-	F	0	query
+1795727424.137601	CSSxed3aZAvYNvqjTl	10.45.0.28	28325	1.1.1.1	53	udp	4660	-	example.com	1	C_INTERNET	1	A	-	-	F	F	T	F	0	-	-	F	0	query
+1795727424.140575	CUQb792DJVnPTy2234	10.45.0.37	58423	8.8.8.8	53	udp	4660	-	example.com	1	C_INTERNET	1	A	-	-	F	F	T	F	0	-	-	F	0	query
+#close	2026-11-26-21-13-12

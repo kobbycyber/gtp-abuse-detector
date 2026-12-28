@@ -1,0 +1,6 @@
+NAME                            IMAGE                         COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+gtp-abuse-detector-core-1       gtp-abuse-detector-core       "/entrypoint.sh"         core       32 seconds ago   Up 26 seconds             2152/udp, 38412/sctp
+gtp-abuse-detector-detector-1   gtp-abuse-detector-detector   "python gtpu_detecto…"   detector   12 seconds ago   Up 11 seconds             
+gtp-abuse-detector-dn-1         gtp-abuse-detector-dn         "python dn_server.py"    dn         12 seconds ago   Up 12 seconds             
+gtp-abuse-detector-mongo-1      mongo:7                       "docker-entrypoint.s…"   mongo      33 seconds ago   Up 32 seconds (healthy)   27017/tcp
+gtp-abuse-detector-ran-1        gtp-abuse-detector-ran        "/run.sh"                ran        12 seconds ago   Up 11 seconds             

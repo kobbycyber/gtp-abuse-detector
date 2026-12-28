@@ -1,0 +1,117 @@
+name: gtp-abuse-detector
+
+# Fixed /24s so every component has a stable address the configs can reference.
+# Both networks are internal-only: Docker adds no NAT and no route off the host,
+# so lab traffic cannot reach any external network. Subscriber N6 traffic
+# terminates at the lab-local `dn` service. scripts/egress_guard.sh adds a host
+# firewall rule that drops and counts any lab-addressed packet on the uplink.
+networks:
+  lab:            # N2/N3 segment: gNB, core (AMF/UPF), optional N3 injector
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.10.10.0/24
+  n6:             # UPF <-> lab-local data network endpoint
+    driver: bridge
+    internal: true
+    ipam:
+      config:
+        - subnet: 10.10.20.0/24
+
+volumes:
+  mongo-data:
+  captures:
+
+services:
+  mongo:
+    image: mongo:7
+    networks:
+      lab:
+        ipv4_address: 10.10.10.5
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.runCommand({ping:1}).ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  core:
+    build: ./core
+    env_file: .env
+    environment:
+      UE_COUNT: "${UE_COUNT:-3}"
+    depends_on:
+      mongo:
+        condition: service_healthy
+    cap_add: [NET_ADMIN]
+    devices:
+      - /dev/net/tun
+    sysctls:
+      - net.ipv4.ip_forward=1
+    networks:
+      # Explicit interface names (Docker Engine 28.1+): with two networks the
+      # engine does not guarantee that N3 is eth0, and the detector must sniff N3.
+      lab:
+        ipv4_address: 10.10.10.10
+        interface_name: n3
+      n6:
+        ipv4_address: 10.10.20.10
+        interface_name: n6
+    volumes:
+      - captures:/captures
+    restart: unless-stopped
+
+  # Lab-local data network: answers ICMP, HTTP, TCP echo and UDP echo.
+  dn:
+    build: ./dn
+    networks:
+      n6:
+        ipv4_address: 10.10.20.100
+    restart: unless-stopped
+
+  ran:
+    build: ./ran
+    env_file: .env
+    environment:
+      UE_COUNT: "${UE_COUNT:-3}"
+    depends_on: [core]
+    cap_add: [NET_ADMIN]
+    devices:
+      - /dev/net/tun
+    networks:
+      lab:
+        ipv4_address: 10.10.10.20
+    restart: unless-stopped
+
+  # The detector shares the core's network namespace, so it reads the very
+  # interface that terminates N3 / GTP-U, passively and outside the forwarding
+  # path. DET_METRICS and DET_PERPKT set per-run output paths (scripts/live_run.sh).
+  detector:
+    build: ./detector
+    depends_on: [core]
+    network_mode: "service:core"
+    cap_add: [NET_ADMIN, NET_RAW]
+    volumes:
+      - captures:/captures
+    command: ["live", "--iface", "n3", "--core-ips", "10.10.10.10,10.10.10.11",
+              "--gnb-ips", "10.10.10.20,10.10.10.21", "--json",
+              "--metrics-out", "${DET_METRICS:-/captures/live.json}",
+              "--per-packet-out", "${DET_PERPKT:-/captures/live_perpacket.jsonl}"]
+    restart: unless-stopped
+
+  # The labelled corpus is sent from a separate host on the N3 segment, so the
+  # crafted packets arrive at the UPF's ingress like a peer's and the UPF's
+  # treatment (decapsulation, forwarding to N6, rejection) can be observed.
+  injector:
+    build: ./attacker
+    profiles: ["tools"]
+    networks:
+      lab:
+        ipv4_address: 10.10.10.66
+    cap_add: [NET_RAW]
+    volumes:
+      - captures:/captures
+    entrypoint: ["python"]
+    command: ["replay.py", "--help"]

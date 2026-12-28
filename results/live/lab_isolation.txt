@@ -1,0 +1,32 @@
+gtp-abuse-detector_lab internal=true subnet=10.10.10.0/24 gateway=10.10.10.1
+gtp-abuse-detector_n6 internal=true subnet=10.10.20.0/24 gateway=10.10.20.1
+== core routes
+10.10.10.0/24 dev n3 proto kernel scope link src 10.10.10.10 
+10.10.20.0/24 dev n6 proto kernel scope link src 10.10.20.10 
+10.45.0.0/16 dev ogstun proto kernel scope link src 10.45.0.1 
+== ran routes
+10.10.10.0/24 dev eth0 proto kernel scope link src 10.10.10.20 
+== dn routes
+10.10.20.0/24 dev eth0 proto kernel scope link src 10.10.20.100 
+== core: ping 8.8.8.8 (must fail)
+ping: connect: Network is unreachable
+== core: TCP 1.1.1.1:443 (must fail)
+bash: connect: Network is unreachable
+bash: line 1: /dev/tcp/1.1.1.1/443: Network is unreachable
+no connection
+== dn: ping 8.8.8.8 (must fail)
+101
+== UE via tunnel: ping 8.8.8.8 (must get no reply)
+2 packets transmitted, 0 received, +2 errors, 100% packet loss, time 1001ms
+
+== UE via tunnel: ping lab DN 10.10.20.100 (should reply)
+2 packets transmitted, 2 received, 0% packet loss, time 1001ms
+rtt min/avg/max/mdev = 3.023/3.166/3.309/0.143 ms
+== UE via tunnel: HTTP lab DN
+200 2048
+Chain GTP_LAB_EGRESS (1 references)
+    pkts      bytes target     prot opt in     out     source               destination         
+       0        0 DROP       0    --  *      enp39s0  10.10.10.0/24        0.0.0.0/0           
+       0        0 DROP       0    --  *      enp39s0  10.10.20.0/24        0.0.0.0/0           
+       0        0 DROP       0    --  *      enp39s0  10.45.0.0/16         0.0.0.0/0           
+host uplink frames with lab addresses: 0

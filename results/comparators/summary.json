@@ -1,0 +1,764 @@
+{
+ "images": [
+  "zeek/zeek:8.2.2 zeek/zeek@sha256:703f0b22af150d9418739b2a012fbfb5d01ee004aded3bd43b0175010db05928",
+  "jasonish/suricata:8.0.7 jasonish/suricata@sha256:bf4bea5b45d9c10265a3ee6628e2ec8930b9d1fb7caf9d1afb63af413b9cbb26",
+  "sha256:2fe68f38ed4a9c0db7412ef659ec2ba3b9e9e4f4b9be3fa09efe1aad431b4fc5"
+ ],
+ "versions": {
+  "zeek_version.txt": "zeek version 8.2.2",
+  "suricata_version.txt": "This is Suricata version 8.0.7 RELEASE",
+  "tshark_version.txt": "TShark (Wireshark) 4.2.2 (Git v4.2.2 packaged as 4.2.2-1.1build3).\nTShark (Wireshark) 4.6.4.\nTShark (Wireshark) 4.6.4."
+ },
+ "ruleset": {
+  "sha256": "0febb11fbff49d113f17f5043941826d8061919d9d8cefa215d46b7bd3322273",
+  "alert_rules_in_file": "53600"
+ },
+ "status_nonzero": [],
+ "runs": {
+  "classes/bare_nested": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 50,
+    "gtp_x1": 50
+   },
+   "tshark_new": {
+    "frames": 50,
+    "gtp_x1": 50
+   }
+  },
+  "classes/benign": {
+   "zeek_analyzer_failures": {},
+   "zeek_weird": {
+    "possible_split_routing": 11,
+    "data_before_established": 11,
+    "QUIC_spurious_short_header_packet_threshold_crossed": 1,
+    "unknown_HTTP_method": 1
+   },
+   "zeek_tunnel_types": {
+    "Tunnel::GTPv1": 4
+   },
+   "zeek_conn_entries": 37,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 51,
+    "gtp_x1": 48,
+    "after_gtp=ip": 45,
+    "ends_in_data": 20,
+    "after_gtp=ipv6": 3,
+    "gtp_x0": 3
+   },
+   "tshark_new": {
+    "frames": 51,
+    "gtp_x1": 48,
+    "after_gtp=ip": 48,
+    "ends_in_data": 20,
+    "gtp_x0": 3
+   }
+  },
+  "classes/inner_to_core": {
+   "zeek_analyzer_failures": {},
+   "zeek_weird": {},
+   "zeek_tunnel_types": {
+    "Tunnel::GTPv1": 2
+   },
+   "zeek_conn_entries": 2,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 50,
+    "gtp_x1": 50,
+    "after_gtp=ip": 50
+   },
+   "tshark_new": {
+    "frames": 50,
+    "gtp_x1": 50,
+    "after_gtp=ip": 50
+   }
+  },
+  "classes/ip_wrapped_nested": {
+   "zeek_analyzer_failures": {
+    "GTP-in-GTP": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {
+    "Tunnel::GTPv1": 2
+   },
+   "zeek_conn_entries": 2,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 50,
+    "gtp_x2": 50,
+    "after_gtp=ip": 50
+   },
+   "tshark_new": {
+    "frames": 50,
+    "gtp_x2": 50,
+    "after_gtp=ip": 50
+   }
+  },
+  "classes/ngap_smuggle": {
+   "zeek_analyzer_failures": {},
+   "zeek_weird": {},
+   "zeek_tunnel_types": {
+    "Tunnel::GTPv1": 2
+   },
+   "zeek_conn_entries": 2,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 50,
+    "gtp_x1": 50,
+    "after_gtp=ip": 50
+   },
+   "tshark_new": {
+    "frames": 50,
+    "gtp_x1": 50,
+    "after_gtp=ip": 50
+   }
+  },
+  "classes/pfcp_smuggle": {
+   "zeek_analyzer_failures": {},
+   "zeek_weird": {},
+   "zeek_tunnel_types": {
+    "Tunnel::GTPv1": 2
+   },
+   "zeek_conn_entries": 51,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 50,
+    "gtp_x1": 50,
+    "after_gtp=ip": 50
+   },
+   "tshark_new": {
+    "frames": 50,
+    "gtp_x1": 50,
+    "after_gtp=ip": 50
+   }
+  },
+  "classes/teid_spoof": {
+   "zeek_analyzer_failures": {},
+   "zeek_weird": {
+    "tunnel_max_changes_per_connection_exceeded": 1
+   },
+   "zeek_tunnel_types": {
+    "Tunnel::GTPv1": 4
+   },
+   "zeek_conn_entries": 3,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 100,
+    "gtp_x1": 100,
+    "after_gtp=ip": 100
+   },
+   "tshark_new": {
+    "frames": 100,
+    "gtp_x1": 100,
+    "after_gtp=ip": 100
+   }
+  },
+  "fixtures/bare_depth2": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_empty": {
+   "zeek_analyzer_failures": {
+    "Truncated GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_error_ind": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_eth_trailer": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "after_gtp=prp": 2
+   }
+  },
+  "fixtures/bare_inner_ip_options": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_inner_ipv6": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_inner_junk": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_inner_psc": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_inner_seq_pn": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_large": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_outer_chain": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_outer_ipv6": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_outer_pn": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_outer_psc_dl": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_outer_psc_ul": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_outer_seq": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_plain": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/bare_signalling": {
+   "zeek_analyzer_failures": {
+    "Truncated GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/neg_ethernet_pdu": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "after_gtp=eth": 40,
+    "ends_in_data": 19
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "after_gtp=eth": 40,
+    "ends_in_data": 18
+   }
+  },
+  "fixtures/neg_gtp_in_app_payload": {
+   "zeek_analyzer_failures": {},
+   "zeek_weird": {},
+   "zeek_tunnel_types": {
+    "Tunnel::GTPv1": 2
+   },
+   "zeek_conn_entries": 41,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "ends_in_data": 40,
+    "after_gtp=ip": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "ends_in_data": 40,
+    "after_gtp=ip": 40
+   }
+  },
+  "fixtures/neg_ip4": {
+   "zeek_analyzer_failures": {},
+   "zeek_weird": {
+    "DNS_unknown_opcode": 2,
+    "DNS_Conn_count_too_large": 1
+   },
+   "zeek_tunnel_types": {
+    "Tunnel::GTPv1": 2
+   },
+   "zeek_conn_entries": 40,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "ends_in_data": 22,
+    "after_gtp=ip": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "after_gtp=ip": 40,
+    "ends_in_data": 21
+   }
+  },
+  "fixtures/neg_ip6": {
+   "zeek_analyzer_failures": {},
+   "zeek_weird": {
+    "QUIC_spurious_short_header_packet_threshold_crossed": 1
+   },
+   "zeek_tunnel_types": {
+    "Tunnel::GTPv1": 2
+   },
+   "zeek_conn_entries": 36,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "ends_in_data": 40,
+    "after_gtp=ipv6": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "ends_in_data": 40,
+    "after_gtp=ip": 40
+   }
+  },
+  "fixtures/neg_psc_only": {
+   "zeek_analyzer_failures": {
+    "Truncated GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/neg_signalling": {
+   "zeek_analyzer_failures": {},
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/neg_unstructured_consistent": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/neg_unstructured_gtp_prefix": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/neg_unstructured_random": {
+   "zeek_analyzer_failures": {
+    "non-IP packet in GTPv1": 1
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {},
+   "zeek_conn_entries": 1,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "ends_in_data": 5,
+    "after_gtp=ip": 2,
+    "after_gtp=ipv6": 4
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40
+   }
+  },
+  "fixtures/wrapped_2152": {
+   "zeek_analyzer_failures": {
+    "GTP-in-GTP": 29
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {
+    "Tunnel::GTPv1": 2
+   },
+   "zeek_conn_entries": 30,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x2": 40,
+    "after_gtp=ip": 40,
+    "ends_in_data": 21
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x2": 40,
+    "after_gtp=ip": 40,
+    "ends_in_data": 21
+   }
+  },
+  "fixtures/wrapped_other_port": {
+   "zeek_analyzer_failures": {
+    "VXLAN 'I' flag not set": 14
+   },
+   "zeek_weird": {},
+   "zeek_tunnel_types": {
+    "Tunnel::GTPv1": 2
+   },
+   "zeek_conn_entries": 37,
+   "suricata_alerts": 0,
+   "suricata_sids": {},
+   "suricata_rules_line": "nfo: detect: 53606 signatures processed. 1253 are IP-only rules, 4545 are inspecting packet payload, 47572 inspect application layer, 110 are decoder event only",
+   "tshark_4_2": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "ends_in_data": 40,
+    "after_gtp=ip": 40
+   },
+   "tshark_new": {
+    "frames": 40,
+    "gtp_x1": 40,
+    "ends_in_data": 40,
+    "after_gtp=ip": 40
+   }
+  }
+ }
+}

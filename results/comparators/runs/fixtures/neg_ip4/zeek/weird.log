@@ -1,0 +1,12 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2026-11-26-21-23-27
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1800000811.000000	CeHGWF1x79bX7cRub8	10.45.0.28	26182	192.0.2.33	53	DNS_unknown_opcode	8	F	zeek	DNS
+1800000816.000000	C5yKnH2XZV3vqpCMb6	10.45.0.9	56918	192.0.2.33	53	DNS_unknown_opcode	13	F	zeek	DNS
+1800000837.000000	C1iZdL3BDIL9z0v9nd	198.51.100.7	53	10.45.0.2	36097	DNS_Conn_count_too_large	-	F	zeek	DNS
+#close	2026-11-26-21-23-27

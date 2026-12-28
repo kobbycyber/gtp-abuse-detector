@@ -1,0 +1,164 @@
+{
+ "seed": 4049,
+ "strict_inner_ip": false,
+ "analytic_first_order": {
+  "uniform_R3_ipv4_sctp": 0.000244140625,
+  "uniform_R3_ipv6_nh132_if_supported": 0.000244140625,
+  "uniform_R1_gate": 1.6298145055770874e-08,
+  "gtp_prefix_R1_gate_given_valid_prefix": 9.5367431640625e-06,
+  "note": "Order-of-magnitude estimates: they ignore option/extension flags, the G-PDU 20-octet minimum and Scapy-specific decode paths."
+ },
+ "uniform": {
+  "n": 500000,
+  "any": 257,
+  "any_wilson95": [
+   0.0004548955558343775,
+   0.0005807794049226623
+  ],
+  "any_cp95": [
+   0.0004530873368799271,
+   0.0005808163361863529
+  ],
+  "by_rule": {
+   "R3_CP_SMUGGLING": {
+    "k": 257,
+    "rate": 0.000514,
+    "wilson95": [
+     0.0004548955558343775,
+     0.0005807794049226623
+    ],
+    "cp95": [
+     0.0004530873368799271,
+     0.0005808163361863529
+    ]
+   }
+  },
+  "rule_errors": {
+   "rule_gtp_in_gtp": 3139,
+   "rule_cp_smuggling": 3139,
+   "rule_inner_to_core": 3139
+  },
+  "examples": [
+   {
+    "rules": [
+     "R3_CP_SMUGGLING"
+    ],
+    "tpdu_head": "41f5430684723d045884145c5a9191eed0d0932a780b6dec"
+   },
+   {
+    "rules": [
+     "R3_CP_SMUGGLING"
+    ],
+    "tpdu_head": "6c5f4be3e35984502ed768ced611ff53295fd2d1283cdd53"
+   },
+   {
+    "rules": [
+     "R3_CP_SMUGGLING"
+    ],
+    "tpdu_head": "47c62059b1cfe9d1c684355490b4c4255b28d2d48c893867"
+   },
+   {
+    "rules": [
+     "R3_CP_SMUGGLING"
+    ],
+    "tpdu_head": "656ff9540cdd84b92d1d5aadc9a7c465427f796cfca371b8"
+   },
+   {
+    "rules": [
+     "R3_CP_SMUGGLING"
+    ],
+    "tpdu_head": "66b3ad74411a84e55943fe2a7a52a374140ec6b1613fd25d"
+   },
+   {
+    "rules": [
+     "R3_CP_SMUGGLING"
+    ],
+    "tpdu_head": "43127a2681175b794384474576a55bc68a6d61553292a6"
+   },
+   {
+    "rules": [
+     "R3_CP_SMUGGLING"
+    ],
+    "tpdu_head": "4ab3b1a028c2ea00d584ebee0f87de94178b47d03c56a4db"
+   },
+   {
+    "rules": [
+     "R3_CP_SMUGGLING"
+    ],
+    "tpdu_head": "40056e0d1318aac2b58437f2b50049b91dc73f7ef68f7a53"
+   },
+   {
+    "rules": [
+     "R3_CP_SMUGGLING"
+    ],
+    "tpdu_head": "57a981b26114d58438a205e84e39ff40a9345104392a6843"
+   },
+   {
+    "rules": [
+     "R3_CP_SMUGGLING"
+    ],
+    "tpdu_head": "66a01b1dffb08482f19ba1e4ba91fc363db07a68646bedc2"
+   }
+  ]
+ },
+ "gtp_prefix": {
+  "n": 500000,
+  "any": 5,
+  "any_wilson95": [
+   4.271409571692815e-06,
+   2.3411295506952618e-05
+  ],
+  "any_cp95": [
+   3.2469804967438317e-06,
+   2.3336508542360757e-05
+  ],
+  "by_rule": {
+   "R1_GTP_IN_GTP": {
+    "k": 5,
+    "rate": 1e-05,
+    "wilson95": [
+     4.271409571692815e-06,
+     2.3411295506952618e-05
+    ],
+    "cp95": [
+     3.2469804967438317e-06,
+     2.3336508542360757e-05
+    ]
+   }
+  },
+  "rule_errors": {},
+  "examples": [
+   {
+    "rules": [
+     "R1_GTP_IN_GTP"
+    ],
+    "tpdu_head": "37ff00b00a35913fc264b78c4f20d97ea21e26ad65386f7c"
+   },
+   {
+    "rules": [
+     "R1_GTP_IN_GTP"
+    ],
+    "tpdu_head": "36ff00c170d8f05c74f1ae7645ca3ca9e74627d1c6611c03"
+   },
+   {
+    "rules": [
+     "R1_GTP_IN_GTP"
+    ],
+    "tpdu_head": "3e1f009169825a0db0c8fd6a4311f3b561a334b4befa4265"
+   },
+   {
+    "rules": [
+     "R1_GTP_IN_GTP"
+    ],
+    "tpdu_head": "3c1f010f83920938835785c04091f8920cdcc333aaf01078"
+   },
+   {
+    "rules": [
+     "R1_GTP_IN_GTP"
+    ],
+    "tpdu_head": "3002004df7c45993419fece17c0cf6954629cec85c763e24"
+   }
+  ]
+ },
+ "seconds": 394.3
+}

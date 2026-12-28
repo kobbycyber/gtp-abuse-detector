@@ -1,0 +1,24 @@
+{
+  "packets_seen": 41616,
+  "gtpu_packets": 41616,
+  "rule_hits": {
+    "R4_INNER_TO_CORE": 11396,
+    "R3_CP_SMUGGLING": 7673,
+    "R2_TEID_SPOOF": 3669,
+    "R1_GTP_IN_GTP": 3769
+  },
+  "latency": {
+    "count": 41616,
+    "mean_us": 230.7,
+    "p50_us": 151.17,
+    "p95_us": 953.39,
+    "p99_us": 1032.69,
+    "max_us": 36760.79
+  },
+  "detector_state": {
+    "teid_entries": 664,
+    "teid_evictions": 0,
+    "teid_expired": 0,
+    "rule_errors": {}
+  }
+}

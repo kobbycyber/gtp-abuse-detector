@@ -1,0 +1,19 @@
+{
+ "scenario": "gtp_encapsulation",
+ "packets_engine_without_r1_but_baseline_r1": 23344,
+ "files": [
+  "capture_20250416_082227.pcap",
+  "capture_20250416_082738.pcap"
+ ],
+ "reasons": {
+  "total_len_gt_available": 23344
+ },
+ "example": {
+  "file": "capture_20250416_082227.pcap",
+  "frame_index": 37,
+  "nested_gtpu_length_field": 141,
+  "nested_message_bytes_captured": 216,
+  "inner_ipv4_total_length": 208
+ },
+ "interpretation": "nested GTP-U Length shorter than the inner IPv4 total length; a conformant endpoint truncates the inner datagram"
+}

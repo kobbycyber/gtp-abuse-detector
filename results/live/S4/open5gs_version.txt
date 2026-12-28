@@ -1,0 +1,4 @@
+Open5GS v2.8.0
+
+open5gs 2.8.0~jammy5
+open5gs-upf 2.8.0~jammy5

@@ -1,0 +1,33 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2026-11-26-21-13-12
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1795727424.131828	ClOKGs4jGvVspUirui	10.45.0.34	57384	151.101.1.140	443	possible_split_routing	-	F	zeek	-
+1795727424.131828	ClOKGs4jGvVspUirui	10.45.0.34	57384	151.101.1.140	443	data_before_established	-	F	zeek	TCP
+1795727424.132121	CzySfV3QcijAp6a1ml	10.45.0.31	33105	151.101.1.140	443	possible_split_routing	-	F	zeek	-
+1795727424.132121	CzySfV3QcijAp6a1ml	10.45.0.31	33105	151.101.1.140	443	data_before_established	-	F	zeek	TCP
+1795727424.132798	C3fmmIkbspvT3XLWc	10.45.0.17	22407	1.1.1.1	443	possible_split_routing	-	F	zeek	-
+1795727424.132798	C3fmmIkbspvT3XLWc	10.45.0.17	22407	1.1.1.1	443	data_before_established	-	F	zeek	TCP
+1795727424.133053	Cuztfd2yUdEa0pNJH3	10.45.0.22	26714	9.9.9.9	443	possible_split_routing	-	F	zeek	-
+1795727424.133053	Cuztfd2yUdEa0pNJH3	10.45.0.22	26714	9.9.9.9	443	data_before_established	-	F	zeek	TCP
+1795727424.133306	C2Eml04X1vHCsAqFDf	10.45.0.18	18482	1.1.1.1	443	possible_split_routing	-	F	zeek	-
+1795727424.133306	C2Eml04X1vHCsAqFDf	10.45.0.18	18482	1.1.1.1	443	data_before_established	-	F	zeek	TCP
+1795727424.133696	C057fu4wqvREv0PVl9	2001:db8:45::b	55077	2001:4860:4860::8888	443	QUIC_spurious_short_header_packet_threshold_crossed	1	F	zeek	-
+1795727424.134381	CS44REc0287zb16u4	10.45.0.27	6504	1.1.1.1	443	possible_split_routing	-	F	zeek	-
+1795727424.134381	CS44REc0287zb16u4	10.45.0.27	6504	1.1.1.1	443	data_before_established	-	F	zeek	TCP
+1795727424.135654	CFnCuZzgkSVWkQ87j	10.45.0.36	28750	9.9.9.9	80	possible_split_routing	-	F	zeek	-
+1795727424.135654	CFnCuZzgkSVWkQ87j	10.45.0.36	28750	9.9.9.9	80	data_before_established	-	F	zeek	TCP
+1795727424.135654	CFnCuZzgkSVWkQ87j	10.45.0.36	28750	9.9.9.9	80	unknown_HTTP_method	ET	F	zeek	-
+1795727424.136097	CuLXvI13YCsKw37Ju3	10.45.0.27	40438	151.101.1.140	443	possible_split_routing	-	F	zeek	-
+1795727424.136097	CuLXvI13YCsKw37Ju3	10.45.0.27	40438	151.101.1.140	443	data_before_established	-	F	zeek	TCP
+1795727424.137445	CR9gNj22fOOr54K3c6	10.45.0.22	49529	1.1.1.1	443	possible_split_routing	-	F	zeek	-
+1795727424.137445	CR9gNj22fOOr54K3c6	10.45.0.22	49529	1.1.1.1	443	data_before_established	-	F	zeek	TCP
+1795727424.138357	CfOSL63kwU8up3m6Zd	10.45.0.5	24104	9.9.9.9	443	possible_split_routing	-	F	zeek	-
+1795727424.138357	CfOSL63kwU8up3m6Zd	10.45.0.5	24104	9.9.9.9	443	data_before_established	-	F	zeek	TCP
+1795727424.140848	C1hmLv4YSWKLRsWyuj	10.45.0.4	22348	9.9.9.9	443	possible_split_routing	-	F	zeek	-
+1795727424.140848	C1hmLv4YSWKLRsWyuj	10.45.0.4	22348	9.9.9.9	443	data_before_established	-	F	zeek	TCP
+#close	2026-11-26-21-13-12
